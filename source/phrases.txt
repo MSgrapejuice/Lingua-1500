@@ -1,0 +1,81 @@
+# Phrases. Order matters: natural everyday expressions first. (x) = optional word, / = alternatives.
+How's it going? / How are you?|¿Qué tal?/¿Cómo estás?/¿Cómo va?/¿Qué tal estás?/¿Cómo te va?/¿Cómo vas?|Tudo bem?/Como vai?/Como você está?/Tudo bom?/Como (é que) você tá?/Como estás?/Como vai você?|Come va?/Come stai?/Tutto bene?
+I don't mind, either is fine|Me da igual/Me da lo mismo|Tanto faz/Para mim tanto faz/Por mim tanto faz|Per me è uguale/È uguale/Fa lo stesso/Per me è lo stesso
+What a pity!|¡Qué pena!/¡Qué lástima!|Que pena!|Che peccato!
+I feel like it|Me apetece/Tengo ganas|Estou com vontade/Estou a fim/Tô a fim/Tenho vontade|Mi va/Ne ho voglia/Ho voglia
+No problem|No hay problema/Sin problema/No pasa nada/Ningún problema|Sem problema/Não tem problema/Não há problema/Sem problemas/Nenhum problema|Nessun problema/Non c'è problema
+Really? (surprised)|¿En serio?/¿De verdad?/¿De veras?|(É) sério?/Mesmo?/É mesmo?/De verdade?/Jura?|Davvero?/Sul serio?/Veramente?
+I have no idea|(No tengo) ni idea/No tengo idea/No tengo ni la menor idea|Não faço ideia/Não tenho (a menor) ideia/(Não faço a) menor ideia/Não faço a mínima ideia/Sei lá|Non ne ho idea/Non ho idea/Boh/Non ne ho la minima idea
+That makes sense|Tiene sentido/Eso tiene sentido|(Isso) faz sentido|Ha senso/Ha (un) senso
+It's not worth it|No vale la pena/No merece la pena|Não vale a pena|Non ne vale la pena/Non vale la pena
+Let me know|Avísame/Ya me dirás/Dime algo/Me avisas|Me avisa/Me avise/Avise-me/Me fala|Fammi sapere/Mi fai sapere
+How do you say that?|¿Cómo se dice (eso)?|Como se diz (isso)?/Como (é que) se diz (isso)?/Como (é que) você diz isso?/Como (é que) fala isso?|Come si dice (questo)?
+Slower, please|Más despacio, por favor/Más lento, por favor|Mais devagar, por favor|Più lentamente, per favore/Più piano, per favore/Più lentamente, per piacere
+What are you up to?|¿Qué haces?/¿Qué estás haciendo?|O que (é que) você está fazendo?/O que você tá fazendo?/Tá fazendo o quê?/Que (é que) você está fazendo?|Che fai?/Cosa fai?/Che cosa fai?/(Che) cosa stai facendo?/Che stai facendo?/Che combini?
+I miss you|Te echo de menos/Te extraño|Estou com saudade(s) (de você)/Sinto (a) sua falta/Tô com saudade(s) (de você)/Tenho saudade(s) (de você)/Sinto saudade(s) (de você)|Mi manchi
+I'm on my way|Estoy de camino/Voy de camino/Estoy en camino/Voy para allá|Estou a caminho/Tô a caminho/Tô indo/Estou indo/Estou chegando|Sto arrivando/Arrivo/Sono per strada/Sono in arrivo
+It depends on you, it's up to you|Depende de ti/Como (tú) quieras/Tú decides|Depende de você/Você decide/Você (é) que sabe/Você que manda|Dipende da te/Decidi tu/Come vuoi (tu)
+Text me when you get home|Avísame cuando llegues (a casa)/Escríbeme cuando llegues (a casa)/Mándame un mensaje cuando llegues (a casa)|Me avisa quando chegar (em casa)/Me manda (uma) mensagem quando chegar (em casa)/Me avise quando chegar (em casa)|Scrivimi quando arrivi (a casa)/Fammi sapere quando arrivi (a casa)/Mandami un messaggio quando arrivi (a casa)
+I'm looking forward to it|Tengo muchas ganas/Estoy deseándolo/Me hace mucha ilusión/Qué ganas/Tengo ganas|Estou ansioso/Estou ansiosa/Mal posso esperar/Não vejo a hora|Non vedo l'ora
+Don't worry|No te preocupes/Tranquilo/Tranquila/No se preocupe|Não se preocupe/Não se preocupa/Fica tranquilo/Fica tranquila/Relaxa/Não esquenta|Non ti preoccupare/Non preoccuparti/Tranquillo/Tranquilla/Non si preoccupi
+Shall we go? / Let's go|¿Vamos?/¿Nos vamos?/Vamos/Vámonos|Vamos?/Vamos/Vamos lá/Bora/Vamos embora/Vambora|Andiamo?/Andiamo/Dai andiamo
+Sounds good to me|Me parece bien/(Me) suena bien/Me parece genial|Acho ótimo/Por mim tudo bem/Parece ótimo/Parece bom/Acho bom/Boa ideia/Me parece bom|Mi sembra una buona idea/Per me va bene/Mi sembra perfetto/Mi va bene/Mi sembra ottimo/(Mi) sembra buono/Ci sta/Mi sembra bene
+I'm fed up, I've had enough|Estoy harto/Estoy harta/Ya no puedo más|Estou de saco cheio/Estou farto/Estou farta/Chega/Não aguento mais/Tô de saco cheio|Sono stufo/Sono stufa/Non ne posso più/Ne ho abbastanza
+I'd like... (ordering)|Quería.../Querría.../Me gustaría.../Quisiera.../Me pones...|Eu queria.../(Eu) gostaria (de).../Queria.../(Eu) vou querer...|Vorrei.../Prendo...
+The bill, please|La cuenta, por favor/Me trae la cuenta, por favor/Me cobras/Me cobra|A conta, por favor/Me vê a conta, por favor/Pode trazer a conta, por favor|Il conto, per favore/Mi porta il conto, per favore/Il conto, per piacere
+Can I pay by card?|¿Puedo pagar con tarjeta?/¿Se puede pagar con tarjeta?|Posso pagar com cartão?/Posso pagar no cartão?/Aceita cartão?/Aceitam cartão?|Posso pagare con la carta?/Posso pagare con (la) carta (di credito)?/Si può pagare con la carta?/Posso pagare col bancomat?
+How much is it?|¿Cuánto cuesta?/¿Cuánto es?/¿Cuánto vale?|Quanto custa?/Quanto é?/Quanto (é que) (isso) custa?/Quanto fica?|Quanto costa?/Quant'è?/Quanto viene?/Quanto fa?
+I'll have the same|Lo mismo para mí/Yo (voy a tomar) lo mismo/Tomaré lo mismo/Para mí lo mismo|O mesmo para mim/(Eu) vou querer o mesmo/Pra mim o mesmo/Quero o mesmo|(Prendo) lo stesso (anch'io)/Lo stesso per me/Anche per me/Per me lo stesso/Prendo la stessa cosa
+Where is the toilet?|¿Dónde está el baño?/¿Dónde están los servicios?/¿Dónde está el servicio?/¿Dónde está el aseo?|Onde (é que) fica o banheiro?/Onde (é que) é o banheiro?/Onde está o banheiro?|Dov'è il bagno?/Dov'è la toilette?/Dove si trova il bagno?/Dove è il bagno?
+I didn't understand|No (lo) he entendido/No (lo) he comprendido/No entendí|(Eu) não entendi/(Eu) não compreendi|Non ho capito
+Can you repeat that?|¿Puedes repetir(lo)?/¿Lo puedes repetir?/¿Puede repetir(lo)?/¿Me lo repites?/¿Puedes repetir eso?|(Você) pode repetir (isso)?/Pode repetir, por favor?|Puoi ripetere?/Può ripetere?/Puoi ripeterlo?/Lo puoi ripetere?/Me lo ripeti?
+I was joking|Era (una) broma/Estaba bromeando/Estaba de broma/Lo decía en broma|(Eu) estava brincando/Era brincadeira/Foi brincadeira/Tava brincando/(Eu) tô brincando|Scherzavo/Stavo scherzando/Era uno scherzo
+You're right|Tienes razón/Tiene razón|Você tem razão/Tem razão/Você está certo/Você está certa/Você tá certo/Você tá certa|Hai ragione/Ha ragione
+It doesn't matter, never mind|No importa/Da igual/No pasa nada/Déjalo|Não importa/Não faz mal/Deixa pra lá/Não tem importância/Deixa para lá/Esquece|Non importa/Non fa niente/Lascia perdere/Fa niente/Lascia stare
+See you later|Hasta luego/Nos vemos (luego)/Hasta después/Hasta más tarde|Até mais (tarde)/Até logo/Até depois|A dopo/Ci vediamo (dopo)/A più tardi
+See you tomorrow|Hasta mañana/Nos vemos mañana|Até amanhã/A gente se vê amanhã/Nos vemos amanhã|A domani/Ci vediamo domani
+Shall we meet at eight?|¿Quedamos a las ocho?/¿Nos vemos a las ocho?|(Vamos) nos encontrar às oito?/A gente se encontra às oito?/Vamos nos ver às oito?/Nos encontramos às oito?/Nos vemos às oito?/A gente se vê às oito?/Pode ser às oito?|Ci vediamo alle otto?/Ci incontriamo alle otto?/Ci troviamo alle otto?
+What time is it?|¿Qué hora es?/¿Tienes hora?|Que horas são?|Che ora è?/Che ore sono?
+At what time?|¿A qué hora?|A que horas?/Que horas?|A che ora?
+I'm running late|Llego tarde/Voy (con) retraso/Voy tarde/Voy a llegar tarde|Estou atrasado/Estou atrasada/Vou me atrasar/Vou chegar atrasado/Vou chegar atrasada/Tô atrasado/Tô atrasada/Vou atrasar|Sono in ritardo/Faccio tardi/Arrivo in ritardo/Farò tardi/Sto facendo tardi
+What do you think?|¿Qué te parece?/¿Qué opinas?/¿Tú qué crees?/¿Qué piensas?/¿Qué crees?|O que (é que) você acha?/Que (é que) você acha?/O que acha?|(Che) cosa ne pensi?/Che ne pensi?/Che ne dici?/(Che) cosa pensi?/Che pensi?/Cosa ne dici?
+I think so|Creo que sí|(Eu) acho que sim|Penso di sì/Credo di sì
+I don't think so|Creo que no/No (lo) creo|(Eu) acho que não|Penso di no/Credo di no/Non credo/Non penso
+Do you feel like a coffee?|¿Te apetece un café?/¿Quieres un café?/¿Tomamos un café?|Quer um café?/Vamos tomar um café?/(Você) está a fim de um café?/Aceita um café?/Tá a fim de um café?/Bora tomar um café?|Ti va un caffè?/Vuoi un caffè?/Prendiamo un caffè?/Hai voglia di un caffè?
+How was your day?|¿Qué tal (tu) día?/¿Cómo ha ido (tu) día?/¿Qué tal ha ido el día?/¿Cómo te ha ido el día?/¿Qué tal el día?/¿Cómo ha sido tu día?/¿Cómo ha ido el día?/¿Cómo fue tu día?|Como foi (o) seu dia?/Como foi o dia?|Com'è andata (la) (tua) giornata?/Com'è andata oggi?/Come è andata oggi?/Come è andata la (tua) giornata?
+I'm tired|Estoy cansado/Estoy cansada|(Eu) estou cansado/(Eu) estou cansada/Tô cansado/Tô cansada|Sono stanco/Sono stanca
+I'm hungry|Tengo hambre|(Eu) estou com fome/Tô com fome/Tenho fome|Ho fame
+Enjoy your meal|Que aproveche/Buen provecho|Bom apetite|Buon appetito
+Cheers! (drinking)|¡Salud!/¡Chinchín!|Saúde!/Tim-tim!|Salute!/Cin cin!/Alla salute!
+Nice to meet you|Encantado/Encantada/Mucho gusto/Un placer|(Muito) prazer/Prazer em conhecê-lo/Prazer em conhecê-la/Prazer em te conhecer|Piacere (di conoscerti)/Molto piacere/Piacere mio
+You're welcome (after thank you)|De nada/No hay de qué|De nada/Por nada/Imagina|Prego/Di niente/Di nulla/Figurati
+Good morning|Buenos días/Buen día|Bom dia|Buongiorno/Buon giorno
+Good afternoon|Buenas tardes|Boa tarde|Buon pomeriggio/Buongiorno
+Good evening|Buenas tardes/Buenas noches|Boa noite|Buonasera/Buona sera
+Good night (going to bed)|Buenas noches|Boa noite|Buonanotte/Buona notte
+Sleep well|Que duermas bien/Duerme bien|Durma bem/Dorme bem|Dormi bene
+Sweet dreams|Dulces sueños/Felices sueños|(Tenha) bons sonhos/Sonha comigo/Bons sonhos|Sogni d'oro
+I love you|Te quiero/Te amo|(Eu) te amo/(Eu) amo você|Ti amo/Ti voglio bene
+I love you (to friends and family)|Te quiero (mucho)|Te adoro/Te amo/Gosto (muito) de você|Ti voglio (tanto) bene
+I'm thinking of you|Estoy pensando en ti/Pienso en ti|(Eu) estou pensando em você/Tô pensando em você/(Eu) penso em você|Ti sto pensando/Ti penso/Sto pensando a te/Penso a te
+You look lovely|Estás muy guapo/Estás muy guapa/Estás guapísimo/Estás guapísima/Estás precioso/Estás preciosa|Você está lindo/Você está linda/Você tá lindo/Você tá linda/Você está muito bonita/Você está muito bonito|Sei bellissimo/Sei bellissima/Stai benissimo/Stai molto bene/Sei molto bella/Sei molto bello
+Take care|Cuídate|Se cuida/Cuide-se/Te cuida|Stammi bene/Abbi cura di te/Riguardati
+A big hug|Un abrazo (muy) fuerte/Un abrazo grande/Un gran abrazo|Um abraço (bem) forte/Um grande abraço/Um abração/Um abraço grande|Un abbraccio forte/Un grande abbraccio/Un forte abbraccio/Un abbraccio grande
+Have a nice day|Que tengas (un) buen día/Buen día|(Tenha) um bom dia/Bom dia/Tenha um ótimo dia|Buona giornata
+Have a nice weekend|Buen fin de semana/Que tengas (un) buen fin de semana|(Tenha um) bom fim de semana/Bom final de semana|Buon fine settimana/Buon weekend
+Have fun!|¡Que te diviertas!/¡Diviértete!/¡Pásalo bien!/¡Que lo pases bien!/¡Pásatelo bien!|Divirta-se!/Divirtam-se!/Se diverte!/Se divirta!|Divertiti!/Buon divertimento!/Divertitevi!
+Have a good trip|Buen viaje/Que tengas (un) buen viaje|(Tenha uma) boa viagem|Buon viaggio
+Good luck!|¡(Mucha) suerte!/¡Buena suerte!|Boa sorte!|Buona fortuna!/In bocca al lupo!
+Congratulations!|¡Enhorabuena!/¡Felicidades!/¡Felicitaciones!|Parabéns!|Congratulazioni!/Complimenti!/Auguri!
+Happy birthday!|¡Feliz cumpleaños!/¡Felicidades!|Feliz aniversário!/Parabéns!|Buon compleanno!/Tanti auguri!/Auguri!
+Get well soon|Que te mejores/Recupérate pronto|(Estimo as) melhoras/Fique bem logo/Melhore logo|Guarisci presto/Rimettiti presto/Buona guarigione
+Can you help me?|¿Me puedes ayudar?/¿Puedes ayudarme?/¿Me ayudas?/¿Me puede ayudar?/¿Puede ayudarme?|(Você) pode me ajudar?/Me ajuda?/Você me ajuda?|Mi puoi aiutare?/Puoi aiutarmi?/Mi aiuti?/Mi può aiutare?/Può aiutarmi?
+Excuse me, how do I get to the centre?|Perdona, ¿cómo llego al centro?/Perdone, ¿cómo llego al centro?/Disculpa, ¿cómo llego al centro?/Disculpe, ¿cómo llego al centro?/Perdona, ¿para ir al centro?/Perdón, ¿cómo llego al centro?/Perdone, ¿para ir al centro?|Com licença, como (é que) (eu) chego ao centro?/Com licença, como (é que) (eu) chego no centro?/Com licença, como (é que) (eu) faço para chegar ao centro?/Desculpe, como (é que) (eu) chego ao centro?/Por favor, como (é que) (eu) chego ao centro?|Scusi, come arrivo in centro?/Scusa, come arrivo in centro?/Scusi, come si arriva in centro?/Scusi, per andare in centro?/Scusa, come si arriva in centro?/Mi scusi, come arrivo in centro?
+Is it far from here?|¿Está lejos (de aquí)?|(É) longe daqui?/Fica longe (daqui)?/É longe?|È lontano (da qui)?
+Turn left|Gira a la izquierda/Gire a la izquierda/A la izquierda|Vire à esquerda/Vira à esquerda|Gira a sinistra/Giri a sinistra/Svolta a sinistra/Giri a sinistra
+I'm just looking, thanks|Solo estoy mirando, gracias/Estoy mirando, gracias/Solo miro, gracias|(Eu) (só) estou (só) olhando, obrigado/(Eu) (só) estou (só) olhando, obrigada/Só tô olhando, obrigado/Só tô olhando, obrigada/Só dando uma olhada, obrigado/Só dando uma olhada, obrigada|Sto solo guardando, grazie/Do solo un'occhiata, grazie/Sto dando un'occhiata, grazie/Guardo solo, grazie
+I'll take it (in a shop)|Me lo llevo/Me la llevo/Me lo quedo/Me la quedo|(Eu) vou levar/(Eu) vou ficar com ele/(Eu) vou ficar com ela/(Eu) levo|Lo prendo/La prendo
+What's your name?|¿Cómo te llamas?/¿Cuál es tu nombre?/¿Cómo se llama?|Qual (é) (o) seu nome?/Como (é que) você se chama?/Como é seu nome?|Come ti chiami?/Come si chiama?/Qual è il tuo nome?
+Where are you from?|¿De dónde eres?/¿De dónde es?|De onde (é que) você é?/De onde é?/Você é de onde?|Di dove sei?/Da dove vieni?/Di dov'è?
+Merry Christmas|Feliz Navidad|Feliz Natal|Buon Natale
+Happy New Year|Feliz Año (Nuevo)/Próspero Año Nuevo|Feliz Ano Novo/Próspero Ano Novo|Buon anno/Felice anno nuovo/Buon anno nuovo

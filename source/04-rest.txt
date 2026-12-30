@@ -1,0 +1,386 @@
+# Phone and media
+mobile phone|el móvil/el teléfono móvil/el celular|o celular|il cellulare/il telefonino
+phone|el teléfono|o telefone|il telefono
+computer|el ordenador/el portátil|o computador|il computer
+internet|internet/el internet/la red|a internet|internet
+website|la página web/el sitio web/la web|o site|il sito/il sito web
+email|el correo electrónico/el correo/el email/el e-mail|o e-mail|l'email/la mail/la posta elettronica
+message|el mensaje|a mensagem|il messaggio
+news|las noticias/la noticia|as notícias/a notícia|le notizie/la notizia
+newspaper|el periódico/el diario|o jornal|il giornale/il quotidiano
+magazine|la revista|a revista|la rivista
+photo|la foto/la fotografía|a foto/a fotografia|la foto/la fotografia
+video|el vídeo|o vídeo|il video
+film, movie|la película|o filme|il film
+series (TV)|la serie|a série|la serie
+episode|el episodio/el capítulo|o episódio/o capítulo|l'episodio/la puntata
+actor|el actor/la actriz|o ator/a atriz|l'attore/l'attrice
+song|la canción|a música/a canção|la canzone
+music|la música|a música|la musica
+radio|la radio|o rádio/a rádio|la radio
+app|la aplicación/la app|o aplicativo/o app|l'app/l'applicazione
+programme|el programa|o programa|il programma
+password|la contraseña|a senha|la password/la parola d'ordine
+screen|la pantalla|a tela|lo schermo
+battery|la batería/la pila|a bateria/a pilha|la batteria/la pila
+charger|el cargador|o carregador|il caricabatterie/il caricatore
+file|el archivo/el fichero|o arquivo|il file/l'archivio
+document|el documento|o documento|il documento
+television|la televisión/la tele/el televisor|a televisão/a tv|la televisione/la tv/il televisore
+game|el juego/el partido|o jogo|il gioco/la partita
+opinion|la opinión|a opinião|l'opinione/il parere
+information|la información|a informação/as informações|l'informazione/le informazioni
+conversation|la conversación|a conversa/a conversação|la conversazione
+phone call|la llamada|a ligação/a chamada/o telefonema|la chiamata/la telefonata
+# Free time
+free time|el tiempo libre|o tempo livre|il tempo libero
+hobby|la afición/el pasatiempo/el hobby|o passatempo/o hobby|l'hobby/il passatempo
+party|la fiesta|a festa|la festa
+birthday|el cumpleaños|o aniversário|il compleanno
+wedding|la boda|o casamento|il matrimonio/le nozze
+gift|el regalo|o presente|il regalo
+Christmas|la Navidad|o Natal|il Natale
+Easter|la Pascua/la Semana Santa|a Páscoa|la Pasqua
+concert|el concierto|o show/o concerto|il concerto
+event|el evento/el acontecimiento|o evento|l'evento
+art|el arte|a arte|l'arte
+sport|el deporte|o esporte|lo sport
+football, soccer|el fútbol|o futebol|il calcio
+ball|la pelota/el balón|a bola|la palla/il pallone
+player|el jugador/la jugadora|o jogador/a jogadora|il giocatore/la giocatrice
+walk, stroll|el paseo|o passeio/a caminhada|la passeggiata
+joke|el chiste/la broma|a piada/a brincadeira|la barzelletta/lo scherzo
+fun|la diversión|a diversão|il divertimento
+joy|la alegría|a alegria|la gioia/l'allegria
+surprise|la sorpresa|a surpresa|la sorpresa
+toy|el juguete|o brinquedo|il giocattolo
+guitar|la guitarra|o violão/a guitarra|la chitarra
+swimming pool|la piscina|a piscina|la piscina
+dance|el baile/la danza|a dança|il ballo/la danza
+date (romantic)|la cita|o encontro|l'appuntamento
+kiss|el beso|o beijo|il bacio
+hug|el abrazo|o abraço|l'abbraccio
+outing, day trip|la excursión|o passeio/a excursão|la gita/l'escursione
+exhibition|la exposición|a exposição|la mostra
+invitation|la invitación|o convite|l'invito
+favour|el favor|o favor|il favore/il piacere
+# Nature and weather
+nature|la naturaleza|a natureza|la natura
+earth|la tierra|a terra|la terra
+sun|el sol|o sol|il sole
+moon|la luna|a lua|la luna
+star|la estrella|a estrela|la stella
+sky|el cielo|o céu|il cielo
+cloud|la nube|a nuvem|la nuvola
+rain|la lluvia|a chuva|la pioggia
+snow|la nieve|a neve|la neve
+wind|el viento|o vento|il vento
+weather|el tiempo|o tempo/o clima|il tempo
+storm|la tormenta|a tempestade|la tempesta/il temporale
+heat|el calor|o calor|il caldo/il calore
+temperature|la temperatura|a temperatura|la temperatura
+air|el aire|o ar|l'aria
+fire|el fuego|o fogo|il fuoco
+smoke|el humo|a fumaça|il fumo
+mountain|la montaña|a montanha|la montagna
+forest|el bosque|a floresta/o bosque|il bosco/la foresta
+tree|el árbol|a árvore|l'albero
+leaf|la hoja|a folha|la foglia
+flower|la flor|a flor|il fiore
+grass|la hierba/el césped|a grama/o capim|l'erba
+plant|la planta|a planta|la pianta
+stone|la piedra|a pedra|la pietra/il sasso
+sand|la arena|a areia|la sabbia
+river|el río|o rio|il fiume
+lake|el lago|o lago|il lago
+sea|el mar|o mar|il mare
+wave|la ola|a onda|l'onda
+beach|la playa|a praia|la spiaggia
+island|la isla|a ilha|l'isola
+coast|la costa|a costa/o litoral|la costa
+gold|el oro|o ouro|l'oro
+sunset|la puesta de sol/el atardecer|o pôr do sol|il tramonto
+# Animals
+animal|el animal|o animal/o bicho|l'animale
+dog|el perro/la perra|o cachorro/o cão|il cane
+cat|el gato/la gata|o gato/a gata|il gatto/la gatta
+horse|el caballo|o cavalo|il cavallo
+cow|la vaca|a vaca|la mucca/la vacca
+pig|el cerdo|o porco|il maiale
+sheep|la oveja|a ovelha|la pecora
+bird|el pájaro/el ave|o pássaro/a ave|l'uccello
+mouse|el ratón|o rato/o camundongo|il topo
+rabbit|el conejo|o coelho|il coniglio
+fish (animal)|el pez|o peixe|il pesce
+fly (insect)|la mosca|a mosca|la mosca
+mosquito|el mosquito|o mosquito/o pernilongo|la zanzara
+# More verbs
+to keep|guardar/quedarse con/mantener|guardar/manter/ficar com|tenere/conservare/mantenere
+to turn|girar/doblar|virar/girar|girare/voltare
+to cut|cortar|cortar|tagliare
+to break|romper|quebrar|rompere/spaccare
+to fall|caer/caerse|cair|cadere
+to throw|tirar/lanzar|jogar/lançar/atirar|lanciare/gettare/buttare/tirare
+to throw away|tirar/tirar a la basura|jogar fora|buttare via/buttare/gettare via
+to push|empujar|empurrar|spingere
+to pull|tirar/tirar de|puxar|tirare
+to touch|tocar|tocar/tocar em/encostar|toccare
+to hit|golpear/pegar|bater/bater em|colpire/picchiare
+to catch|coger/atrapar|pegar/apanhar|prendere/acchiappare
+to pick up (someone)|recoger/ir a buscar|buscar/pegar/ir buscar|andare a prendere/passare a prendere
+to build|construir|construir|costruire
+to repair|reparar/arreglar|consertar/reparar|riparare/aggiustare
+to paint|pintar|pintar|dipingere/pitturare/verniciare
+to draw|dibujar|desenhar|disegnare
+to sing|cantar|cantar|cantare
+to dance|bailar/danzar|dançar|ballare/danzare
+to swim|nadar|nadar|nuotare
+to jump|saltar|pular/saltar|saltare
+to climb|escalar/subir/trepar|escalar/subir|arrampicarsi/scalare/salire
+to fly|volar|voar|volare
+to go up|subir|subir|salire
+to go down|bajar|descer|scendere
+to get on (a bus)|subir/subirse|subir/entrar/embarcar|salire
+to get off (a bus)|bajar/bajarse|descer/sair|scendere
+to cross|cruzar/atravesar|atravessar/cruzar|attraversare
+to pass (go past)|pasar|passar|passare
+to move (change position)|mover/moverse|mover/mexer/mover-se|muovere/muoversi/spostare
+to move house|mudarse|mudar-se/mudar/se mudar/mudar de casa|traslocare/cambiare casa/trasferirsi
+to park|aparcar|estacionar|parcheggiare
+to come with someone, to accompany|acompañar|acompanhar|accompagnare
+to invite|invitar|convidar|invitare
+to celebrate|celebrar/festejar|comemorar/celebrar|festeggiare/celebrare
+to give (as a gift)|regalar|presentear/dar de presente|regalare
+to thank|agradecer/dar las gracias|agradecer|ringraziare
+to greet|saludar|cumprimentar/saudar|salutare
+to say goodbye|despedirse|despedir-se/se despedir|salutare/congedarsi
+to introduce (someone)|presentar|apresentar|presentare
+to kiss|besar|beijar|baciare
+to hug|abrazar|abraçar|abbracciare
+to marry, to get married|casarse|casar/casar-se/se casar|sposarsi/sposare
+to fall in love|enamorarse|apaixonar-se/se apaixonar|innamorarsi
+to miss (a person)|echar de menos/extrañar|sentir falta/sentir saudade/ter saudade/sentir falta de/sentir saudades/ter saudades|mancare/sentire la mancanza
+to miss (a bus)|perder|perder|perdere
+to smile|sonreír|sorrir|sorridere
+to shout|gritar|gritar|gridare/urlare
+to argue (quarrel)|discutir/pelear|discutir/brigar|litigare/discutere
+to fight|luchar/pelear|lutar/brigar|lottare/combattere
+to lie (not tell the truth)|mentir|mentir|mentire/dire bugie
+to promise|prometer|prometer|promettere
+to trust|confiar/confiar en/fiarse|confiar/confiar em|fidarsi/fidarsi di
+to doubt|dudar|duvidar|dubitare
+to be afraid|tener miedo|ter medo/estar com medo|avere paura
+to worry|preocuparse|preocupar-se/se preocupar|preoccuparsi
+to get angry|enfadarse/enojarse|ficar bravo/ficar com raiva/zangar-se/ficar brava|arrabbiarsi
+to forgive|perdonar|perdoar|perdonare
+to apologise|disculparse/pedir perdón/pedir disculpas|desculpar-se/pedir desculpas/se desculpar/pedir desculpa|scusarsi/chiedere scusa
+to disturb, to bother|molestar|incomodar/perturbar/atrapalhar|disturbare/dare fastidio
+to surprise|sorprender|surpreender|sorprendere
+to hate|odiar|odiar|odiare
+to wish|desear|desejar|desiderare/augurare
+to dream|soñar|sonhar|sognare
+to notice|notar/darse cuenta/darse cuenta de|notar/perceber/reparar|notare/accorgersi
+to recognise|reconocer|reconhecer|riconoscere
+to discover|descubrir|descobrir|scoprire
+to find out|enterarse/averiguar|descobrir/ficar sabendo|scoprire/venire a sapere
+to imagine|imaginar/imaginarse|imaginar|immaginare
+to decide|decidir|decidir|decidere
+to plan|planear/planificar|planejar|pianificare/progettare
+to prepare|preparar|preparar|preparare
+to organise|organizar|organizar|organizzare
+to suggest, to propose|proponer/sugerir|sugerir/propor|proporre/suggerire
+to agree|estar de acuerdo|concordar/estar de acordo|essere d'accordo/concordare
+to accept|aceptar|aceitar|accettare
+to refuse|negarse/rechazar|recusar/recusar-se/se recusar|rifiutare/rifiutarsi
+to describe|describir|descrever|descrivere
+to discuss|discutir/hablar de|discutir|discutere
+to chat|charlar|conversar/bater papo|chiacchierare
+to translate|traducir|traduzir|tradurre
+to pronounce|pronunciar|pronunciar|pronunciare
+to practise|practicar|praticar|praticare/esercitarsi/fare pratica
+to teach|enseñar|ensinar|insegnare
+to check|comprobar/revisar/verificar|verificar/conferir/checar|controllare/verificare
+to correct|corregir|corrigir|correggere
+to improve|mejorar|melhorar|migliorare
+to compare|comparar|comparar|confrontare/paragonare
+to count|contar|contar|contare
+to spend (money)|gastar|gastar|spendere
+to spend (time)|pasar|passar|passare/trascorrere
+to save (money)|ahorrar|economizar/poupar/guardar dinheiro|risparmiare/mettere da parte
+to earn|ganar|ganhar|guadagnare
+to lend|prestar/dejar|emprestar|prestare
+to borrow|pedir prestado/tomar prestado|pegar emprestado/pedir emprestado|prendere in prestito/chiedere in prestito
+to give back|devolver|devolver|restituire/ridare/rendere
+to rent|alquilar|alugar|affittare/noleggiare/prendere in affitto
+to book, to reserve|reservar|reservar|prenotare/riservare
+to steal|robar|roubar/furtar|rubare
+to hide|esconder/ocultar/esconderse|esconder/esconder-se|nascondere/nascondersi
+to delete|borrar/eliminar|apagar/excluir/deletar|cancellare/eliminare
+to charge (a phone)|cargar|carregar|caricare
+to work, to function|funcionar|funcionar|funzionare
+to put on (clothes)|ponerse|vestir/colocar/pôr|mettersi/indossare
+to wear|llevar/llevar puesto|usar/vestir|portare/indossare
+to take off (clothes)|quitarse|tirar|togliersi/togliere
+to get dressed|vestirse|vestir-se/se vestir|vestirsi
+to have a shower|ducharse|tomar banho/tomar uma ducha|farsi la doccia/fare la doccia/fare una doccia
+to rest|descansar|descansar|riposare/riposarsi
+to fall asleep|dormirse/quedarse dormido/quedarse dormida|adormecer/pegar no sono|addormentarsi
+to hurry|darse prisa/apresurarse|apressar-se/se apressar|sbrigarsi/affrettarsi
+to smoke|fumar|fumar|fumare
+to breathe|respirar|respirar|respirare
+to smell|oler|cheirar|sentire odore/odorare/annusare
+to grow|crecer|crescer|crescere
+to be born|nacer|nascer|nascere
+to die|morir/morirse|morrer|morire
+to kill|matar|matar|uccidere/ammazzare
+to look after, to take care of|cuidar/cuidar de|cuidar/cuidar de/tomar conta de|prendersi cura di/badare a/occuparsi di
+to save, to rescue|salvar/rescatar|salvar/resgatar|salvare
+to protect|proteger|proteger|proteggere
+to avoid|evitar|evitar|evitare
+to pay attention|prestar atención/tener cuidado|prestar atenção|fare attenzione/stare attento/prestare attenzione
+to rain|llover|chover|piovere
+to snow|nevar|nevar|nevicare
+to burn|quemar/arder|queimar|bruciare
+to fill|llenar|encher|riempire
+to add|añadir/agregar|adicionar/acrescentar|aggiungere
+to remove|quitar/eliminar|remover/tirar|togliere/rimuovere
+to share|compartir|compartilhar/dividir|condividere
+to join, to connect|unir/conectar|unir/conectar/ligar|unire/collegare
+to continue|continuar/seguir|continuar|continuare
+to create|crear|criar|creare
+to develop|desarrollar|desenvolver|sviluppare
+to belong|pertenecer|pertencer|appartenere
+to exist|existir|existir|esistere
+to fit (be the right size)|quedar bien/caber/valer|servir/caber|andare bene/stare bene/calzare
+to be missing|faltar|faltar|mancare
+to serve|servir|servir|servire
+to support|apoyar|apoiar|sostenere/supportare/appoggiare
+to fail|fracasar/fallar/suspender|fracassar/falhar|fallire/bocciare
+to manage to, to succeed in|lograr/conseguir|conseguir|riuscire/riuscire a/farcela
+to go to bed|acostarse/irse a la cama|ir dormir/deitar-se/ir para a cama/se deitar|andare a letto/coricarsi
+to go for a walk|dar un paseo/pasear/ir a pasear|passear/dar uma volta/dar um passeio|fare una passeggiata/passeggiare
+to watch TV|ver la tele/ver la televisión|assistir TV/assistir à TV/ver TV/ver televisão/assistir televisão|guardare la TV/guardare la televisione
+to tidy up|ordenar/recoger|arrumar/organizar|mettere in ordine/riordinare
+to get used to|acostumbrarse/acostumbrarse a|acostumar-se/se acostumar|abituarsi/abituarsi a
+to be in a hurry|tener prisa|estar com pressa/ter pressa|avere fretta/essere di fretta
+to be sleepy|tener sueño|estar com sono/ter sono|avere sonno
+to be cold (feel cold)|tener frío|estar com frio/sentir frio|avere freddo
+to be hot (feel hot)|tener calor|estar com calor/sentir calor|avere caldo
+to deserve|merecer/merecerse|merecer|meritare/meritarsi
+to solve|resolver/solucionar|resolver/solucionar|risolvere
+to destroy|destruir|destruir|distruggere
+to control|controlar|controlar|controllare
+to hang|colgar|pendurar|appendere
+to sign (a document)|firmar|assinar|firmare
+to realise|darse cuenta/darse cuenta de|perceber/dar-se conta/se dar conta|rendersi conto/accorgersi
+to complain|quejarse|reclamar/queixar-se|lamentarsi
+to regret|arrepentirse/lamentar|arrepender-se/se arrepender/lamentar|pentirsi/rimpiangere
+to bet|apostar|apostar|scommettere
+to take a photo|hacer una foto/sacar una foto|tirar uma foto/tirar foto|fare una foto/scattare una foto
+to relax|relajarse/relajar|relaxar|rilassarsi/rilassare
+to exercise, to work out|hacer ejercicio/entrenar|fazer exercício/malhar/treinar/fazer exercícios|fare esercizio/allenarsi/fare ginnastica
+to scare|asustar/dar miedo|assustar/dar medo|spaventare/fare paura
+# Abstract ideas
+thing|la cosa|a coisa|la cosa
+life|la vida|a vida|la vita
+love|el amor|o amor|l'amore
+death|la muerte|a morte|la morte
+fear|el miedo|o medo|la paura
+hope|la esperanza|a esperança|la speranza
+friendship|la amistad|a amizade|l'amicizia
+relationship|la relación|a relação/o relacionamento|la relazione/il rapporto
+feeling|el sentimiento|o sentimento|il sentimento/la sensazione
+thought|el pensamiento|o pensamento|il pensiero
+mind|la mente|a mente|la mente
+soul|el alma|a alma|l'anima
+wish|el deseo|o desejo|il desiderio
+truth|la verdad|a verdade|la verità
+lie (untruth)|la mentira|a mentira|la bugia/la menzogna
+right (legal)|el derecho|o direito|il diritto
+law|la ley|a lei|la legge
+rule|la regla/la norma|a regra|la regola
+order (tidiness)|el orden|a ordem|l'ordine
+freedom|la libertad|a liberdade|la libertà
+peace|la paz|a paz|la pace
+war|la guerra|a guerra|la guerra
+politics|la política|a política|la politica
+government|el gobierno|o governo|il governo
+society|la sociedad|a sociedade|la società
+economy|la economía|a economia|l'economia
+religion|la religión|a religião|la religione
+God|Dios|Deus|Dio
+culture|la cultura|a cultura|la cultura
+tradition|la tradición|a tradição|la tradizione
+difference|la diferencia|a diferença|la differenza
+advantage|la ventaja|a vantagem|il vantaggio
+danger|el peligro|o perigo|il pericolo
+risk|el riesgo|o risco|il rischio
+safety, security|la seguridad|a segurança|la sicurezza
+respect|el respeto|o respeito|il rispetto
+trust|la confianza|a confiança|la fiducia
+responsibility|la responsabilidad|a responsabilidade|la responsabilità
+decision|la decisión|a decisão|la decisione
+choice|la elección/la opción|a escolha/a opção|la scelta
+meaning|el significado/el sentido|o significado/o sentido|il significato/il senso
+sense|el sentido|o sentido|il senso
+chance, coincidence|la casualidad/la coincidencia|a coincidência/o acaso|il caso/la coincidenza
+luck|la suerte|a sorte|la fortuna
+happiness|la felicidad|a felicidade|la felicità
+sadness|la tristeza|a tristeza|la tristezza
+anger|la ira/la rabia/el enfado|a raiva/a ira|la rabbia/l'ira
+kind, type|el tipo/la clase|o tipo|il tipo/il genere
+way, manner|la manera/la forma/el modo|a maneira/o jeito/a forma/o modo|il modo/la maniera
+shape, form|la forma|a forma|la forma
+height|la altura|a altura|l'altezza
+piece|el trozo/el pedazo/la pieza|o pedaço/a peça|il pezzo
+rest, remainder|el resto|o resto|il resto
+case (situation)|el caso|o caso|il caso
+opportunity|la oportunidad/la ocasión|a oportunidade/a chance|l'opportunità/l'occasione
+possibility|la posibilidad|a possibilidade|la possibilità
+situation|la situación|a situação|la situazione
+change|el cambio|a mudança|il cambiamento
+progress|el progreso|o progresso|il progresso
+cause|la causa|a causa|la causa
+interest|el interés|o interesse|l'interesse
+attention|la atención|a atenção|l'attenzione
+patience|la paciencia|a paciência|la pazienza
+stress|el estrés|o estresse|lo stress
+silence|el silencio|o silêncio|il silenzio
+noise|el ruido|o barulho/o ruído|il rumore
+smell|el olor|o cheiro|l'odore
+habit|la costumbre/el hábito|o hábito/o costume|l'abitudine
+memory|la memoria/el recuerdo|a memória/a lembrança|la memoria/il ricordo
+mood|el humor/el estado de ánimo|o humor|l'umore
+value|el valor|o valor|il valore
+faith|la fe|a fé|la fede
+experience|la experiencia|a experiência|l'esperienza
+knowledge|el conocimiento/los conocimientos|o conhecimento|la conoscenza
+education|la educación|a educação|l'istruzione/l'educazione
+secret|el secreto|o segredo|il segreto
+fault, guilt|la culpa|a culpa|la colpa
+power|el poder|o poder|il potere
+advice|el consejo/los consejos|o conselho/os conselhos|il consiglio/i consigli
+fact|el hecho|o fato|il fatto
+promise|la promesa|a promessa|la promessa
+fate, destiny|el destino|o destino|il destino
+system|el sistema|o sistema|il sistema
+service|el servicio|o serviço|il servizio
+machine|la máquina|a máquina|la macchina
+energy|la energía|a energia|l'energia
+list|la lista|a lista|la lista
+form (to fill in)|el formulario|o formulário|il modulo/il formulario
+crime|el crimen/el delito|o crime|il crimine/il delitto/il reato
+prison|la cárcel/la prisión|a prisão/a cadeia|la prigione/il carcere
+weapon|el arma|a arma|l'arma
+victim|la víctima|a vítima|la vittima
+army|el ejército|o exército|l'esercito
+divorce|el divorcio|o divórcio|il divorzio
+funeral|el funeral/el entierro|o funeral/o enterro/o velório|il funerale
+ghost|el fantasma|o fantasma|il fantasma
+angel|el ángel|o anjo|l'angelo
+devil|el diablo/el demonio|o diabo/o demônio|il diavolo
+courage|el valor/el coraje/la valentía|a coragem|il coraggio
+shame|la vergüenza|a vergonha|la vergogna
+pity, shame (what a pity)|la pena/la lástima|a pena|il peccato
+effort|el esfuerzo|o esforço|lo sforzo
+hole|el agujero/el hoyo|o buraco|il buco

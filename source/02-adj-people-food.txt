@@ -1,0 +1,378 @@
+# Adjectives
+good|bueno/buena/buen|bom/boa|buono/buona/buon
+bad|malo/mala/mal|ruim/mau/má|cattivo/cattiva/brutto/male
+big|grande/gran|grande|grande/grosso
+small|pequeño|pequeno|piccolo
+new|nuevo|novo|nuovo
+old|viejo/antiguo/mayor|velho/antigo|vecchio/antico
+young|joven|jovem|giovane
+long|largo|longo/comprido|lungo
+short (length)|corto/breve|curto/breve|corto/breve
+tall, high|alto|alto|alto
+short (height), low|bajo|baixo|basso
+wide|ancho/amplio|largo/amplo|largo/ampio
+narrow|estrecho|estreito|stretto
+thick|grueso|grosso/espesso|spesso/grosso
+fat|gordo|gordo|grasso
+thin, slim|delgado/flaco/fino|magro/fino|magro/sottile/snello
+heavy|pesado|pesado|pesante
+light (not heavy)|ligero|leve|leggero
+easy|fácil|fácil|facile
+difficult|difícil|difícil|difficile
+simple|sencillo/simple|simples|semplice
+important|importante|importante|importante
+correct, right|correcto|certo/correto|giusto/corretto
+wrong|equivocado/incorrecto/mal|errado/incorreto|sbagliato
+true|verdadero/cierto/verdad|verdadeiro/verdade|vero
+false|falso|falso|falso
+possible|posible|possível|possibile
+impossible|imposible|impossível|impossibile
+necessary|necesario|necessário|necessario
+free (not busy, at liberty)|libre|livre|libero
+free (costs nothing)|gratis/gratuito|grátis/gratuito/de graça|gratis/gratuito
+full|lleno|cheio/lotado|pieno
+empty|vacío|vazio|vuoto
+open|abierto|aberto|aperto
+closed|cerrado|fechado|chiuso
+hot|caliente|quente|caldo
+cold|frío|frio|freddo
+cool (temperature)|fresco|fresco|fresco
+wet|mojado|molhado|bagnato
+dry|seco|seco|asciutto/secco
+clean|limpio|limpo|pulito
+dirty|sucio|sujo|sporco
+bright (full of light)|luminoso/claro/brillante|claro/iluminado/luminoso|luminoso/chiaro
+dark|oscuro|escuro|scuro/buio
+loud|ruidoso/alto/fuerte|alto/barulhento|rumoroso/forte/alto
+quiet|silencioso/tranquilo|silencioso/quieto/tranquilo|silenzioso/tranquillo
+fast|rápido|rápido|veloce/rapido
+slow|lento|lento/devagar|lento
+strong|fuerte|forte|forte
+weak|débil|fraco|debole
+beautiful|bonito/hermoso/bello/precioso/guapo|bonito/lindo/belo|bello/bella/bellissimo
+handsome, good-looking|guapo|bonito/lindo/gato|bello/bella/di bell'aspetto
+ugly|feo|feio|brutto
+nice, kind|amable/simpático/majo|gentil/simpático/legal/amável|gentile/simpatico/carino
+friendly|simpático/amable/agradable|simpático/amigável|simpatico/amichevole/cordiale
+funny|gracioso/divertido|engraçado/divertido|divertente/buffo
+sad|triste|triste|triste
+happy|feliz/contento|feliz/contente|felice/contento
+tired|cansado|cansado|stanco
+healthy|sano/saludable|saudável|sano
+sick, ill|enfermo/malo|doente|malato/ammalato
+full (after eating)|lleno|satisfeito/cheio|sazio/pieno
+rich|rico|rico|ricco
+poor|pobre|pobre|povero
+expensive|caro|caro|caro/costoso
+cheap|barato|barato|economico/a buon mercato
+ready|listo/preparado|pronto|pronto
+finished|terminado/acabado|terminado/acabado|finito/terminato
+dangerous|peligroso|perigoso|pericoloso
+safe|seguro|seguro|sicuro
+sure, certain|seguro|certo/seguro|sicuro/certo
+calm|tranquilo/calmado|calmo/tranquilo|calmo/tranquillo
+crazy|loco|louco/maluco/doido|pazzo/matto
+strange|extraño/raro|estranho/esquisito|strano
+normal|normal|normal|normale
+better|mejor|melhor|migliore/meglio
+worse|peor|pior|peggiore/peggio
+the best|el mejor/la mejor/lo mejor|o melhor/a melhor|il migliore/la migliore/il meglio
+great, awesome|genial/estupendo/guay|ótimo/legal/incrível|fantastico/ottimo/bellissimo/grande
+exciting|emocionante|emocionante/empolgante|emozionante/entusiasmante
+boring|aburrido|chato/entediante|noioso
+interesting|interesante|interessante|interessante
+embarrassing|vergonzoso/embarazoso|constrangedor/constrangedora/vergonhoso|imbarazzante
+disgusting|asqueroso/repugnante|nojento|disgustoso/schifoso
+delicious|delicioso/rico/riquísimo|delicioso/gostoso|delizioso/buonissimo/squisito
+sweet|dulce|doce|dolce
+sour|ácido/agrio|azedo/ácido|acido/aspro
+bitter|amargo|amargo|amaro
+salty|salado|salgado|salato
+spicy (hot)|picante|apimentado/picante|piccante
+fresh|fresco|fresco|fresco
+own (my own)|propio|próprio|proprio
+different|diferente/distinto|diferente|diverso/differente
+similar|parecido/similar|parecido/semelhante/similar|simile
+equal|igual|igual|uguale
+common|común|comum|comune
+current, present-day|actual|atual|attuale
+private|privado|privado/particular|privato
+public|público|público|pubblico
+political|político|político|politico
+social|social|social|sociale
+Spanish|español/española|espanhol/espanhola|spagnolo
+Portuguese|portugués/portuguesa|português/portuguesa|portoghese
+Italian|italiano|italiano|italiano
+Brazilian|brasileño|brasileiro|brasiliano
+English|inglés/inglesa|inglês/inglesa|inglese
+German|alemán/alemana|alemão/alemã|tedesco
+French|francés/francesa|francês/francesa|francese
+American|estadounidense/americano|americano/norte-americano/estadunidense|americano/statunitense
+European|europeo|europeu/europeia|europeo
+foreign|extranjero|estrangeiro|straniero
+well-known|conocido|conhecido|conosciuto/noto
+famous|famoso|famoso|famoso
+dear|querido|querido/caro|caro
+evil, wicked|malvado/malo|malvado/mau/má|malvagio/cattivo
+angry|enfadado/enojado|bravo/zangado/irritado|arrabbiato
+furious|furioso|furioso|furioso/infuriato
+honest|honesto/sincero|honesto/sincero|onesto/sincero
+intelligent, clever|inteligente/listo|inteligente/esperto|intelligente/furbo
+stupid|estúpido/tonto|burro/estúpido/idiota|stupido
+nervous|nervioso|nervoso|nervoso/agitato
+worried|preocupado|preocupado|preoccupato
+in love|enamorado|apaixonado|innamorato
+married|casado|casado|sposato
+single (not married)|soltero|solteiro|single/celibe/nubile
+busy|ocupado|ocupado|occupato/impegnato
+hardworking|trabajador/trabajadora|trabalhador/trabalhadora/esforçado|laborioso/gran lavoratore/diligente
+lazy|perezoso/vago|preguiçoso|pigro
+satisfied|satisfecho|satisfeito|soddisfatto
+proud|orgulloso|orgulhoso|orgoglioso/fiero
+grateful|agradecido|grato/agradecido|grato/riconoscente
+useful|útil|útil|utile
+practical|práctico|prático|pratico
+modern|moderno|moderno|moderno
+comfortable|cómodo|confortável/cômodo|comodo/confortevole
+straight|recto|reto|dritto/diritto
+round|redondo|redondo|rotondo/tondo
+deep|profundo/hondo|profundo/fundo|profondo
+soft|blando/suave|macio/mole/suave|morbido/soffice
+hard (not soft)|duro|duro|duro
+broken|roto|quebrado|rotto
+perfect|perfecto|perfeito|perfetto
+typical|típico|típico|tipico
+wonderful|maravilloso|maravilhoso|meraviglioso/stupendo
+terrible|terrible/horrible|terrível/horrível|terribile/orribile
+popular|popular|popular|popolare
+careful|cuidadoso/prudente|cuidadoso/cauteloso|attento/prudente
+personal|personal|pessoal|personale
+serious|serio/grave|sério/grave|serio/grave
+polite|educado/cortés|educado/cortês|educato/cortese
+shy|tímido|tímido|timido
+jealous|celoso|ciumento/com ciúmes|geloso
+surprised|sorprendido|surpreso|sorpreso
+pregnant|embarazada|grávida|incinta
+alive|vivo|vivo|vivo
+dead|muerto|morto|morto
+raw|crudo|cru/crua|crudo
+pretty, cute|mono/lindo/bonito|fofo/bonitinho/lindo|carino
+clear|claro|claro|chiaro
+whole, entire|entero/todo|inteiro/todo|intero/tutto
+special|especial|especial|speciale
+main|principal|principal|principale
+available|disponible|disponível|disponibile
+drunk|borracho|bêbado|ubriaco
+sober, not drunk|sobrio|sóbrio|sobrio
+guilty|culpable|culpado|colpevole
+innocent|inocente|inocente|innocente
+responsible|responsable|responsável|responsabile
+patient|paciente|paciente|paziente
+rude|maleducado/grosero|grosseiro/mal-educado/grosso|maleducato/scortese
+brave|valiente|corajoso/valente|coraggioso
+curious|curioso|curioso|curioso
+confused|confundido/confuso|confuso|confuso
+ridiculous|ridículo|ridículo|ridicolo
+natural|natural|natural|naturale
+human|humano|humano|umano
+international|internacional|internacional|internazionale
+blind|ciego|cego|cieco
+naked|desnudo|nu/nua/pelado|nudo
+powerful|poderoso/potente|poderoso/potente|potente
+illegal|ilegal|ilegal|illegale
+excellent|excelente|excelente|eccellente/ottimo
+charming|encantador/encantadora|encantador/encantadora/charmoso|affascinante/incantevole
+bored|aburrido|entediado|annoiato
+disappointed|decepcionado|decepcionado/desapontado|deluso
+relaxed|relajado|relaxado|rilassato
+cosy|acogedor/acogedora|aconchegante|accogliente
+# Colours
+red|rojo|vermelho|rosso
+blue|azul|azul|blu/azzurro
+green|verde|verde|verde
+yellow|amarillo|amarelo|giallo
+black|negro|preto/negro|nero
+white|blanco|branco|bianco
+grey|gris|cinza/cinzento|grigio
+brown|marrón|marrom/castanho|marrone
+orange (colour)|naranja|laranja|arancione
+pink|rosa|rosa/cor-de-rosa|rosa
+purple|morado/violeta/púrpura|roxo/violeta|viola
+# Places and directions
+everywhere|en todas partes/por todas partes|em todo lugar/por toda parte/em toda parte|dappertutto/ovunque/dovunque
+somewhere|en algún lugar/en algún sitio/en alguna parte|em algum lugar|da qualche parte
+nowhere|en ningún lugar/en ningún sitio/en ninguna parte|em lugar nenhum/em nenhum lugar|da nessuna parte
+outside|fuera/afuera|fora/lá fora/do lado de fora|fuori
+inside|dentro/adentro|dentro/lá dentro|dentro
+upstairs, up|arriba|em cima/lá em cima/para cima|su/di sopra/sopra
+downstairs, down|abajo|embaixo/lá embaixo/para baixo|giù/di sotto/sotto
+left|la izquierda/a la izquierda/izquierdo|a esquerda/à esquerda/esquerdo|la sinistra/a sinistra/sinistro
+right (not left)|la derecha/a la derecha/derecho|a direita/à direita/direito|la destra/a destra/destro
+straight ahead|todo recto/recto/derecho|em frente/reto/sempre em frente|dritto/sempre dritto/diritto
+back (to go back)|atrás/de vuelta|de volta/para trás|indietro
+away (far from here)|lejos/fuera|embora/longe/fora|via/lontano
+opposite, across from|enfrente/enfrente de|em frente/em frente de/do outro lado|di fronte/di fronte a
+north|el norte|o norte|il nord
+south|el sur|o sul|il sud
+east|el este|o leste|l'est
+west|el oeste|o oeste|l'ovest
+middle|el medio/el centro|o meio|il mezzo/il centro
+side|el lado|o lado|il lato/la parte
+# People
+person|la persona|a pessoa|la persona
+people|la gente/las personas|as pessoas/a gente|la gente/le persone
+man|el hombre|o homem|l'uomo
+woman|la mujer|a mulher|la donna
+child|el niño/la niña|a criança|il bambino/la bambina
+boy|el chico/el niño/el muchacho|o menino/o garoto|il ragazzo/il bambino
+girl|la chica/la niña/la muchacha|a menina/a garota|la ragazza/la bambina
+friend|el amigo/la amiga|o amigo/a amiga|l'amico/l'amica
+boyfriend|el novio|o namorado|il ragazzo/il fidanzato
+girlfriend|la novia|a namorada|la ragazza/la fidanzata
+family|la familia|a família|la famiglia
+parents|los padres|os pais|i genitori
+father|el padre|o pai|il padre
+mother|la madre|a mãe|la madre
+dad|el papá|o papai/o pai|il papà/il babbo
+mum|la mamá|a mamãe/a mãe|la mamma
+son|el hijo|o filho|il figlio
+daughter|la hija|a filha|la figlia
+brother|el hermano|o irmão|il fratello
+sister|la hermana|a irmã|la sorella
+grandfather|el abuelo|o avô/o vovô|il nonno
+grandmother|la abuela|a avó/a vovó|la nonna
+grandparents|los abuelos|os avós|i nonni
+grandson|el nieto|o neto|il nipote
+granddaughter|la nieta|a neta|la nipote
+uncle|el tío|o tio|lo zio
+aunt|la tía|a tia|la zia
+cousin|el primo/la prima|o primo/a prima|il cugino/la cugina
+nephew|el sobrino|o sobrinho|il nipote
+niece|la sobrina|a sobrinha|la nipote
+husband|el marido/el esposo|o marido/o esposo|il marito
+wife|la mujer/la esposa|a esposa/a mulher|la moglie
+mother-in-law|la suegra|a sogra|la suocera
+father-in-law|el suegro|o sogro|il suocero
+baby|el bebé|o bebê/a bebê/o neném|il bebè/il neonato/il bambino
+adult|el adulto/la adulta|o adulto/a adulta|l'adulto/l'adulta
+teenager|el adolescente/la adolescente|o adolescente/a adolescente|l'adolescente
+neighbour|el vecino/la vecina|o vizinho/a vizinha|il vicino/la vicina/il vicino di casa
+guest|el invitado/la invitada/el huésped|o convidado/a convidada/o hóspede|l'ospite/l'invitato
+colleague|el compañero/la compañera/el colega|o colega/a colega|il collega/la collega
+boss|el jefe/la jefa|o chefe/a chefe|il capo/la capo
+customer|el cliente/la clienta/la cliente|o cliente/a cliente|il cliente/la cliente
+teacher|el profesor/la profesora/el maestro/la maestra|o professor/a professora|l'insegnante/il professore/la professoressa/il maestro/la maestra
+student|el estudiante/la estudiante/el alumno/la alumna|o estudante/a estudante/o aluno/a aluna|lo studente/la studentessa/l'alunno
+doctor|el médico/la médica/el doctor/la doctora|o médico/a médica/o doutor/a doutora|il medico/il dottore/la dottoressa
+nurse|el enfermero/la enfermera|o enfermeiro/a enfermeira|l'infermiere/l'infermiera
+police officer|el policía/la policía|o policial/a policial|il poliziotto/la poliziotta/l'agente
+driver|el conductor/la conductora|o motorista/a motorista|l'autista/il conducente/il guidatore
+shop assistant|el dependiente/la dependienta/el vendedor|o vendedor/a vendedora/o atendente|il commesso/la commessa
+waiter|el camarero/la camarera|o garçom/a garçonete|il cameriere/la cameriera
+cook|el cocinero/la cocinera|o cozinheiro/a cozinheira|il cuoco/la cuoca
+lawyer|el abogado/la abogada|o advogado/a advogada|l'avvocato/l'avvocata/l'avvocatessa
+engineer|el ingeniero/la ingeniera|o engenheiro/a engenheira|l'ingegnere
+artist|el artista/la artista|o artista/a artista|l'artista
+hairdresser|el peluquero/la peluquera|o cabeleireiro/a cabeleireira|il parrucchiere/la parrucchiera
+stranger|el desconocido/la desconocida/el extraño|o estranho/o desconhecido/a estranha/a desconhecida|lo sconosciuto/la sconosciuta/l'estraneo
+foreigner|el extranjero/la extranjera|o estrangeiro/a estrangeira|lo straniero/la straniera
+couple|la pareja|o casal|la coppia
+partner (in life)|la pareja|o companheiro/a companheira/o parceiro/a parceira|il compagno/la compagna/il partner
+group|el grupo|o grupo|il gruppo
+team|el equipo|a equipe/o time|la squadra
+name|el nombre|o nome|il nome
+surname|el apellido|o sobrenome|il cognome
+age|la edad|a idade|l'età
+king|el rey|o rei|il re
+queen|la reina|a rainha|la regina
+president|el presidente/la presidenta|o presidente/a presidente/a presidenta|il presidente/la presidente
+judge|el juez/la jueza/la juez|o juiz/a juíza|il giudice/la giudice
+soldier|el soldado/la soldado|o soldado|il soldato/la soldatessa
+thief|el ladrón/la ladrona|o ladrão/a ladra|il ladro/la ladra
+enemy|el enemigo/la enemiga|o inimigo/a inimiga|il nemico/la nemica
+journalist|el periodista/la periodista|o jornalista/a jornalista|il giornalista/la giornalista
+# Food and drink
+food|la comida|a comida|il cibo/il mangiare
+bread|el pan|o pão|il pane
+butter|la mantequilla|a manteiga|il burro
+cheese|el queso|o queijo|il formaggio
+egg|el huevo|o ovo|l'uovo
+milk|la leche|o leite|il latte
+yogurt|el yogur|o iogurte|lo yogurt
+meat|la carne|a carne|la carne
+chicken (food)|el pollo|o frango/a galinha|il pollo
+beef|la carne de vaca/la ternera/la carne de res|a carne de vaca/a carne bovina/a carne de boi|il manzo/la carne di manzo
+pork|la carne de cerdo/el cerdo|a carne de porco/o porco|il maiale/la carne di maiale
+ham|el jamón|o presunto|il prosciutto
+fish (food)|el pescado|o peixe|il pesce
+vegetables|las verduras/la verdura/las hortalizas|os legumes/as verduras/os vegetais|la verdura/le verdure/gli ortaggi
+fruit|la fruta|a fruta|la frutta
+apple|la manzana|a maçã|la mela
+banana|el plátano/la banana|a banana|la banana
+orange (fruit)|la naranja|a laranja|l'arancia
+lemon|el limón|o limão/o limão-siciliano|il limone
+strawberry|la fresa|o morango|la fragola
+grape|la uva|a uva|l'uva
+peach|el melocotón|o pêssego|la pesca
+pear|la pera|a pera|la pera
+potato|la patata|a batata|la patata
+tomato|el tomate|o tomate|il pomodoro
+onion|la cebolla|a cebola|la cipolla
+garlic|el ajo|o alho|l'aglio
+carrot|la zanahoria|a cenoura|la carota
+pepper (vegetable)|el pimiento|o pimentão|il peperone
+mushroom|el champiñón/la seta|o cogumelo|il fungo
+salad|la ensalada|a salada|l'insalata
+lettuce|la lechuga|a alface|la lattuga/l'insalata
+rice|el arroz|o arroz|il riso
+beans|las judías/las alubias/los frijoles|o feijão/os feijões|i fagioli
+pasta|la pasta|o macarrão/a massa|la pasta
+soup|la sopa|a sopa|la zuppa/la minestra
+sandwich|el bocadillo/el sándwich|o sanduíche|il panino
+cake|la tarta/el pastel/el bizcocho|o bolo/a torta|la torta
+chocolate|el chocolate|o chocolate|il cioccolato/la cioccolata
+biscuit, cookie|la galleta|o biscoito/a bolacha|il biscotto
+ice cream|el helado|o sorvete|il gelato
+sweets, candy|los caramelos/los dulces/las chucherías/las golosinas|as balas/os doces|le caramelle/i dolciumi
+dessert|el postre|a sobremesa|il dolce/il dessert
+sugar|el azúcar|o açúcar|lo zucchero
+salt|la sal|o sal|il sale
+pepper (spice)|la pimienta|a pimenta-do-reino/a pimenta|il pepe
+oil|el aceite|o óleo/o azeite|l'olio
+olive oil|el aceite de oliva|o azeite/o azeite de oliva|l'olio d'oliva/l'olio di oliva
+sauce|la salsa|o molho|la salsa/il sugo
+flour|la harina|a farinha/a farinha de trigo|la farina
+honey|la miel|o mel|il miele
+jam|la mermelada|a geleia|la marmellata/la confettura
+nut (food)|el fruto seco/la nuez/los frutos secos|a noz/a castanha|la noce/la frutta secca
+water|el agua|a água|l'acqua
+ice|el hielo|o gelo|il ghiaccio
+juice|el zumo|o suco|il succo
+coffee|el café|o café|il caffè
+tea|el té|o chá|il tè
+beer|la cerveza|a cerveja|la birra
+wine|el vino|o vinho|il vino
+drink|la bebida|a bebida|la bevanda/la bibita
+breakfast|el desayuno|o café da manhã|la colazione
+lunch|la comida/el almuerzo|o almoço|il pranzo
+dinner|la cena|o jantar|la cena
+snack|la merienda/el tentempié|o lanche|lo spuntino/la merenda
+meal|la comida|a refeição|il pasto
+to have breakfast|desayunar|tomar café da manhã/tomar café|fare colazione
+to have lunch|comer/almorzar|almoçar|pranzare
+to have dinner|cenar|jantar|cenare
+restaurant|el restaurante|o restaurante|il ristorante
+bar|el bar|o bar|il bar
+café|la cafetería/el café|a cafeteria/o café|il caffè/il bar
+menu|la carta/el menú|o cardápio/o menu|il menù/il menu
+bill (restaurant)|la cuenta|a conta|il conto
+tip (money)|la propina|a gorjeta|la mancia
+plate|el plato|o prato|il piatto
+cup|la taza|a xícara|la tazza
+glass (for drinking)|el vaso/la copa|o copo|il bicchiere
+bottle|la botella|a garrafa|la bottiglia
+fork|el tenedor|o garfo|la forchetta
+knife|el cuchillo|a faca|il coltello
+spoon|la cuchara|a colher|il cucchiaio
+recipe|la receta|a receita|la ricetta
+taste, flavour|el sabor|o sabor/o gosto|il sapore/il gusto

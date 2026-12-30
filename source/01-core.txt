@@ -1,0 +1,429 @@
+# Essentials
+yes|sí|sim|sì
+no|no|não|no
+not|no|não|non
+please|por favor|por favor/faz favor|per favore/per piacere/perfavore
+thank you|gracias|obrigado/obrigada|grazie
+hello|hola|olá/oi|ciao/salve
+goodbye|adiós/hasta luego|tchau/adeus/até logo|arrivederci/ciao/addio
+sorry (apologising)|perdón/lo siento/disculpa|desculpa/desculpe/perdão|scusa/scusi/mi dispiace
+I|yo|eu|io
+you (one person, informal)|tú|você/tu|tu
+he|él|ele|lui/egli
+she|ella|ela|lei/ella
+we|nosotros/nosotras|nós/a gente|noi
+you (plural)|vosotros/vosotras/ustedes|vocês|voi
+they|ellos/ellas|eles/elas|loro/essi/esse
+you (one person, formal)|usted|o senhor/a senhora/você/senhor/senhora|Lei
+the (singular)|el/la|o/a|il/la/lo/l'
+a, an|un/una|um/uma|un/una/uno/un'
+and|y/e|e|e/ed
+or|o/u|ou|o/oppure
+but|pero|mas|ma/però
+because|porque|porque|perché
+that (I think that...)|que|que|che
+if|si|se|se
+with|con|com|con
+without|sin|sem|senza
+for (this is for you)|para|para/pra|per
+of|de|de|di
+from (I am from...)|de/desde|de|da/di
+in|en|em|in
+to (I'm going to...)|a|a/para|a
+on (on top of)|en/sobre/encima de|em/sobre/em cima de|su/sopra
+this (one)|este/esta/esto|este/esta/isto/esse/essa/isso|questo/questa
+that (one)|ese/esa/eso/aquel/aquella/aquello|esse/essa/isso/aquele/aquela/aquilo|quello/quella
+here|aquí/acá|aqui/cá|qui/qua
+there|ahí/allí/allá|lá/ali/aí|lì/là
+there is, there are|hay|há/tem/existe/existem|c'è/ci sono
+very|muy|muito|molto
+much, a lot|mucho/mucha|muito/muita|molto/molta/tanto/tanta
+many|muchos/muchas|muitos/muitas|molti/molte/tanti/tante
+a little|un poco/poco|um pouco/pouco|un po'/un poco/poco
+more|más|mais|più
+less|menos|menos|meno
+also|también|também|anche/pure
+only|solo/sólo/solamente|só/somente/apenas|solo/soltanto/solamente
+too (too big)|demasiado|demais/muito/demasiado|troppo
+too much|demasiado/demasiada|demais/demasiado/muito|troppo/troppa
+enough|bastante/suficiente|bastante/suficiente|abbastanza/sufficiente
+well (I speak it well)|bien|bem|bene
+badly|mal|mal|male
+like, as|como|como|come
+my|mi/mis|meu/minha/meus/minhas|mio/mia/miei/mie/il mio/la mia
+your (one person, informal)|tu/tus|seu/sua/teu/tua/seus/suas|tuo/tua/tuoi/tue/il tuo/la tua
+his|su/sus|dele/seu/sua|suo/sua/suoi/sue/il suo/la sua
+her (her book)|su/sus|dela/seu/sua|suo/sua/suoi/sue/il suo/la sua
+our|nuestro/nuestra/nuestros/nuestras|nosso/nossa/nossos/nossas|nostro/nostra/nostri/nostre/il nostro/la nostra
+your (plural)|vuestro/vuestra/vuestros/vuestras/su/sus|seu/sua/de vocês/seus/suas|vostro/vostra/vostri/vostre/il vostro/la vostra
+their|su/sus|deles/delas/seu/sua|loro/il loro/la loro
+me (he sees me)|me|me|mi
+me (with... / for me)|mí|mim|me
+you (I see you)|te|te/você|ti
+him (I see him)|lo/le|o/ele|lo
+her (I see her)|la|a/ela|la
+us (he sees us)|nos|nos/a gente|ci
+them (I see them)|los/las|os/as/eles/elas|li/le
+with me|conmigo|comigo|con me
+with you (one person, informal)|contigo|com você/contigo|con te
+everything|todo|tudo|tutto
+nothing|nada|nada|niente/nulla
+something|algo/alguna cosa|algo/alguma coisa|qualcosa
+someone|alguien|alguém|qualcuno
+nobody|nadie|ninguém|nessuno
+everyone|todos/todo el mundo/todas|todos/todo mundo/todas|tutti/tutte
+all (all day, all the...)|todo/toda/todos/todas|todo/toda/todos/todas|tutto/tutta/tutti/tutte
+every, each|cada|cada/todo|ogni/ciascuno
+some (a few)|algunos/algunas/unos/unas|alguns/algumas/uns/umas|alcuni/alcune/qualche/dei
+none, not any|ninguno/ninguna/ningún|nenhum/nenhuma|nessuno/nessuna/nessun
+other|otro/otra|outro/outra|altro/altra
+the same|el mismo/la misma/lo mismo/mismo|o mesmo/a mesma/mesmo/mesma|lo stesso/la stessa/stesso/stessa
+both|ambos/ambas/los dos/las dos|ambos/ambas/os dois/as duas|entrambi/entrambe/tutti e due/ambedue
+few, not many|pocos/pocas|poucos/poucas|pochi/poche
+several|varios/varias|vários/várias|diversi/diverse/vari/varie/parecchi
+herself, himself, themselves (reflexive)|se|se|si
+so, therefore|así que/por eso/entonces/por lo tanto|então/por isso/portanto|quindi/perciò/dunque/allora
+then (after that)|entonces/luego/después|então/depois|poi/allora
+when (when I arrive...)|cuando|quando|quando
+while|mientras|enquanto|mentre
+although|aunque|embora/apesar de/ainda que|anche se/benché/sebbene
+however|sin embargo/no obstante|no entanto/porém/contudo/entretanto|tuttavia/però/comunque
+until|hasta|até|fino a/finché/fino
+since (since Monday)|desde|desde|da
+before|antes/antes de|antes/antes de|prima/prima di
+after|después/después de/tras|depois/depois de/após|dopo
+during|durante|durante|durante
+between|entre|entre|tra/fra
+against|contra|contra|contro
+about (talk about)|sobre/de/acerca de|sobre/acerca de/de|su/di/riguardo a
+under|debajo de/bajo/debajo|debaixo de/embaixo de/sob/debaixo|sotto
+over, above|encima de/sobre/por encima de/encima|acima de/em cima de/sobre/acima|sopra/al di sopra di
+next to|al lado de/junto a|ao lado de/junto a|accanto a/vicino a/di fianco a
+behind|detrás de/detrás/tras|atrás de/atrás|dietro/dietro a
+in front of|delante de/enfrente de/delante|na frente de/em frente a/diante de/à frente de|davanti a/di fronte a/davanti
+near|cerca/cerca de|perto/perto de|vicino/vicino a
+far|lejos/lejos de|longe/longe de|lontano/lontano da
+through|a través de/por|através de/por|attraverso/per
+instead of|en vez de/en lugar de|em vez de/no lugar de/ao invés de|invece di/al posto di
+instead|en cambio/en su lugar|em vez disso/no lugar|invece
+or else, otherwise|si no/de lo contrario|senão/caso contrário|altrimenti/se no/sennò
+either... or|o... o|ou... ou|o... o
+neither... nor|ni... ni|nem... nem|né... né
+neither, not either|tampoco|também não/nem|neanche/nemmeno/neppure
+not even|ni siquiera/ni|nem/nem mesmo/nem sequer|nemmeno/neanche/neppure
+even (even me)|incluso/hasta/aun|até/até mesmo/inclusive|perfino/persino/anche/addirittura
+as soon as|en cuanto/tan pronto como|assim que/logo que|appena/non appena
+so that|para que|para que|affinché/perché/in modo che
+of course|claro/por supuesto/desde luego|claro/é claro/com certeza|certo/certamente/ovviamente/naturalmente
+maybe|quizás/quizá/tal vez/a lo mejor|talvez/quem sabe|forse/magari
+probably|probablemente|provavelmente|probabilmente
+certainly|seguro/ciertamente/seguramente|com certeza/certamente|certamente/di sicuro/sicuramente
+exactly|exactamente/exacto|exatamente/exato|esattamente/esatto
+really|de verdad/realmente|de verdade/realmente/mesmo|davvero/veramente/realmente
+actually, in fact|en realidad/de hecho|na verdade/na realidade/de fato|in realtà/infatti/veramente
+almost|casi|quase|quasi
+hardly|apenas/casi no|mal/quase não|appena/a malapena/quasi non
+about, approximately|más o menos/unos/aproximadamente/alrededor de|mais ou menos/aproximadamente/cerca de/uns|circa/più o meno/all'incirca
+quite, fairly|bastante|bastante/bem|abbastanza/piuttosto
+especially|sobre todo/especialmente|especialmente/principalmente/sobretudo|soprattutto/specialmente
+unfortunately|por desgracia/desgraciadamente/lamentablemente|infelizmente|purtroppo/sfortunatamente
+luckily|por suerte/afortunadamente/menos mal|felizmente/por sorte/ainda bem|per fortuna/fortunatamente/meno male
+hopefully|ojalá|tomara/se Deus quiser/espero que sim|speriamo/magari
+by the way|por cierto/a propósito|a propósito/por falar nisso/aliás|a proposito/comunque
+anyway, in any case|de todos modos/de todas formas/en cualquier caso|de qualquer forma/de qualquer jeito/em todo caso/enfim|comunque/in ogni caso
+besides, moreover|además|além disso/aliás|inoltre/in più/per di più
+for example|por ejemplo|por exemplo|per esempio/ad esempio
+not at all|en absoluto/para nada/nada|de jeito nenhum/nem um pouco/de modo algum|per niente/affatto/per nulla
+together|juntos/juntas|juntos/juntas|insieme
+alone|solo/sola|sozinho/sozinha/só|da solo/da sola/solo/sola
+any, whichever|cualquier/cualquiera|qualquer|qualsiasi/qualunque
+whether|si|se|se
+than (bigger than)|que|que/do que|di/che
+according to|según|segundo/de acordo com/conforme|secondo
+towards|hacia|em direção a/para/rumo a|verso
+except|excepto/salvo/menos|exceto/menos/salvo|eccetto/tranne/salvo
+thanks to|gracias a|graças a|grazie a
+because of|por/a causa de/por culpa de|por causa de/devido a|a causa di/per colpa di
+it depends|depende|depende|dipende
+OK, all right|vale/de acuerdo/está bien/bueno|tá bom/está bem/tudo bem/certo/ok/beleza|va bene/d'accordo/ok
+welcome (to a guest)|bienvenido/bienvenida/bienvenidos|bem-vindo/bem-vinda/bem-vindos|benvenuto/benvenuta/benvenuti
+Mr, sir|el señor|o senhor|il signore/signor
+Mrs, madam|la señora|a senhora/dona|la signora
+at least|al menos/por lo menos/como mínimo|pelo menos/ao menos|almeno/per lo meno
+forever|para siempre|para sempre|per sempre
+completely|completamente/totalmente/del todo|completamente/totalmente|completamente/del tutto/totalmente
+slowly|despacio/lentamente|devagar/lentamente|piano/lentamente
+quickly|rápido/rápidamente/deprisa|rápido/rapidamente/depressa|velocemente/in fretta/rapidamente
+seriously, for real|en serio/de verdad|sério/a sério/de verdade|sul serio/davvero/seriamente
+a bit more|un poco más|um pouco mais/mais um pouco|un po' di più/ancora un po'
+myself (I did it myself)|yo mismo/yo misma|eu mesmo/eu mesma|io stesso/io stessa/da solo/da sola
+# Question words
+what|qué|que/o que/o quê/quê|che cosa/cosa/che
+who|quién/quiénes|quem|chi
+where|dónde|onde|dove
+when (question)|cuándo|quando|quando
+why|por qué|por que/por quê/porque|perché/come mai
+how|cómo|como|come
+how much|cuánto/cuánta|quanto/quanta|quanto/quanta
+how many|cuántos/cuántas|quantos/quantas|quanti/quante
+which|cuál/cuáles/qué|qual/quais|quale/quali/che
+whose (question)|de quién|de quem|di chi
+where to|adónde/a dónde|para onde/aonde|dove
+where from|de dónde|de onde|da dove/di dove
+with whom|con quién|com quem|con chi
+how long (time)|cuánto tiempo|quanto tempo|quanto tempo/da quanto tempo
+how often|con qué frecuencia/cada cuánto|com que frequência|quanto spesso/ogni quanto
+what for|para qué|para que/para quê/pra quê|per cosa/a che cosa/a cosa
+what kind of|qué tipo de/qué clase de|que tipo de|che tipo di
+since when|desde cuándo|desde quando|da quando
+# Common verbs
+to be (permanent: who, what)|ser|ser|essere
+to be (state or place)|estar|estar/ficar|essere/stare
+to have|tener|ter|avere
+to do, to make|hacer|fazer|fare
+to go|ir|ir|andare
+to come|venir|vir|venire
+to want|querer|querer|volere
+to be able to, can|poder|poder/conseguir|potere/riuscire a
+to have to, must|tener que/deber|ter que/ter de/dever|dovere
+to need|necesitar|precisar/precisar de/necessitar|avere bisogno di/avere bisogno
+to like|gustar|gostar/gostar de|piacere
+to know (a fact)|saber|saber|sapere
+to know (a person or place)|conocer|conhecer|conoscere
+to say|decir|dizer/falar|dire
+to speak|hablar|falar|parlare
+to see|ver|ver|vedere
+to look at|mirar|olhar/olhar para|guardare
+to hear|oír|ouvir/escutar|sentire/udire
+to listen|escuchar|escutar/ouvir|ascoltare
+to give|dar|dar|dare
+to take|tomar/coger|pegar/tomar|prendere
+to put|poner|pôr/colocar/botar|mettere
+to bring|traer|trazer|portare
+to carry, to take along|llevar|levar/carregar|portare
+to get, to receive|recibir|receber|ricevere
+to find|encontrar/hallar|encontrar/achar|trovare
+to look for|buscar|procurar/buscar|cercare
+to think|pensar|pensar|pensare
+to believe|creer|acreditar/crer|credere
+to understand|entender/comprender|entender/compreender|capire/comprendere
+to ask (a question)|preguntar|perguntar|chiedere/domandare
+to ask for, to request|pedir|pedir|chiedere
+to answer|responder/contestar|responder|rispondere
+to eat|comer|comer|mangiare
+to drink|beber|beber/tomar|bere
+to sleep|dormir|dormir|dormire
+to live|vivir|viver|vivere
+to live (reside)|vivir/residir|morar/viver|abitare/vivere
+to work|trabajar|trabalhar|lavorare
+to learn|aprender|aprender|imparare
+to study|estudiar|estudar|studiare
+to help|ayudar|ajudar|aiutare
+to use|usar/utilizar|usar/utilizar|usare/utilizzare
+to try (attempt)|intentar/tratar de|tentar|provare/tentare/cercare di
+to try (food, clothes)|probar/probarse|provar/experimentar|provare/assaggiare
+to begin, to start|empezar/comenzar|começar/iniciar|cominciare/iniziare
+to finish|terminar/acabar|terminar/acabar|finire/terminare
+to stop (doing something)|parar/dejar de|parar/parar de/deixar de|smettere/smettere di/fermarsi
+to wait|esperar|esperar|aspettare
+to stay, to remain|quedarse/permanecer|ficar/permanecer|restare/rimanere
+to happen|pasar/ocurrir/suceder|acontecer/ocorrer|succedere/accadere/capitare
+to leave (a place)|irse/salir/marcharse|ir embora/sair/partir|partire/andare via/andarsene/lasciare
+to leave (something somewhere)|dejar|deixar|lasciare
+to let, to allow|dejar/permitir|deixar/permitir|lasciare/permettere
+to go out|salir|sair|uscire
+to enter|entrar|entrar|entrare
+to arrive|llegar|chegar|arrivare
+to come back, to return|volver/regresar|voltar/retornar/regressar|tornare/ritornare
+to open|abrir|abrir|aprire
+to close|cerrar|fechar|chiudere
+to buy|comprar|comprar|comprare/acquistare
+to pay|pagar|pagar|pagare
+to cost|costar|custar|costare
+to sell|vender|vender|vendere
+to read|leer|ler|leggere
+to write|escribir|escrever|scrivere
+to call (by phone)|llamar/telefonear|ligar/telefonar|chiamare/telefonare
+to be called (name)|llamarse|chamar-se/se chamar|chiamarsi
+to show|mostrar/enseñar|mostrar|mostrare/far vedere
+to tell (a story)|contar|contar|raccontare
+to explain|explicar|explicar|spiegare
+to repeat|repetir|repetir|ripetere
+to forget|olvidar/olvidarse|esquecer/esquecer-se|dimenticare/dimenticarsi/scordare
+to remember|recordar/acordarse|lembrar/lembrar-se/se lembrar/recordar|ricordare/ricordarsi
+to change|cambiar|mudar/trocar|cambiare
+to choose|elegir/escoger|escolher|scegliere
+to feel|sentir/sentirse|sentir/sentir-se|sentire/sentirsi
+to love|amar/querer|amar|amare
+to hope|esperar|esperar/ter esperança|sperare
+to walk|caminar/andar|caminhar/andar|camminare
+to run|correr|correr|correre
+to drive|conducir|dirigir|guidare
+to travel|viajar|viajar|viaggiare
+to sit down|sentarse|sentar/sentar-se|sedersi/mettersi a sedere
+to get up|levantarse|levantar/levantar-se|alzarsi
+to wake up|despertarse/despertar|acordar/despertar|svegliarsi/svegliare
+to meet (by arrangement)|quedar con/quedar/reunirse/encontrarse|encontrar/encontrar-se/se encontrar|incontrare/incontrarsi/vedersi
+to meet (for the first time)|conocer|conhecer|conoscere
+to send|enviar/mandar|enviar/mandar|mandare/inviare/spedire
+to lose|perder|perder|perdere
+to win|ganar|ganhar/vencer|vincere
+to play (a game)|jugar|jogar/brincar|giocare
+to play (an instrument)|tocar|tocar|suonare
+to cook|cocinar|cozinhar|cucinare
+to wash|lavar|lavar|lavare
+to clean|limpiar|limpar|pulire
+to order (in a restaurant)|pedir|pedir|ordinare
+to mean|significar/querer decir|significar/querer dizer|significare/voler dire
+to prefer|preferir|preferir|preferire
+to be right|tener razón|ter razão/estar certo/estar certa|avere ragione
+to be hungry|tener hambre|estar com fome/ter fome|avere fame
+to be thirsty|tener sed|estar com sede/ter sede|avere sete
+to visit|visitar|visitar|visitare/andare a trovare
+to follow|seguir|seguir|seguire
+to seem|parecer|parecer|sembrare/parere
+to become|convertirse en/hacerse/volverse|tornar-se/virar/se tornar/ficar|diventare/divenire
+to hold|sostener/sujetar/tener|segurar|tenere
+to lie down|acostarse/tumbarse/echarse|deitar/deitar-se|sdraiarsi/stendersi/coricarsi
+to turn on|encender/poner|ligar/acender|accendere
+to turn off|apagar|desligar/apagar|spegnere
+to laugh|reír/reírse|rir|ridere
+to cry|llorar|chorar|piangere
+to enjoy oneself|divertirse/pasarlo bien|divertir-se/se divertir|divertirsi
+to hurt (my head hurts)|doler|doer|fare male/dolere
+to suppose, to guess|suponer/imaginar|supor/imaginar/achar|supporre/immaginare
+to matter|importar|importar|importare/contare
+to be ... years old|tener... años|ter... anos|avere... anni
+to be wrong, to be mistaken|equivocarse/estar equivocado/estar equivocada|estar errado/estar errada/enganar-se/se enganar|sbagliarsi/avere torto/sbagliare
+to be lucky|tener suerte|ter sorte|essere fortunato/essere fortunata/avere fortuna
+# Time
+now|ahora|agora|adesso/ora
+today|hoy|hoje|oggi
+tomorrow|mañana|amanhã|domani
+yesterday|ayer|ontem|ieri
+the day after tomorrow|pasado mañana|depois de amanhã|dopodomani
+the day before yesterday|anteayer/antes de ayer|anteontem|l'altro ieri/ieri l'altro/avantieri
+tonight|esta noche|hoje à noite/esta noite|stasera/stanotte
+last night|anoche|ontem à noite|ieri sera/ieri notte/la notte scorsa
+always|siempre|sempre|sempre
+never|nunca/jamás|nunca/jamais|mai/non... mai
+sometimes|a veces/algunas veces|às vezes/de vez em quando|a volte/qualche volta
+often|a menudo/muchas veces/con frecuencia|muitas vezes/frequentemente/com frequência/sempre|spesso
+rarely|raramente/rara vez/pocas veces|raramente|raramente/di rado
+usually|normalmente/generalmente|geralmente/normalmente|di solito/normalmente/solitamente
+again|otra vez/de nuevo/nuevamente|de novo/outra vez/novamente|di nuovo/ancora/un'altra volta
+already|ya|já|già
+still, yet|todavía/aún|ainda|ancora
+no longer|ya no|não mais/já não|non più/più
+soon|pronto|logo/em breve|presto/tra poco/fra poco
+later|más tarde/luego/después|mais tarde/depois|più tardi/dopo
+early|temprano/pronto|cedo|presto
+late|tarde|tarde|tardi
+immediately|inmediatamente/enseguida/de inmediato|imediatamente/já/na hora|subito/immediatamente
+suddenly|de repente/de pronto|de repente|all'improvviso/improvvisamente/di colpo
+first (first of all)|primero/en primer lugar|primeiro/em primeiro lugar|prima/per prima cosa/innanzitutto
+finally, in the end|al final/por fin/finalmente|finalmente/no final/por fim|alla fine/finalmente/infine
+meanwhile|mientras tanto/entretanto|enquanto isso|nel frattempo/intanto
+back then|en aquel entonces/entonces/en aquella época|naquela época/naquele tempo|allora/a quei tempi/all'epoca
+before, formerly|antes|antigamente/antes|una volta/prima/un tempo
+nowadays|hoy en día/actualmente|hoje em dia/atualmente|oggi/al giorno d'oggi/oggigiorno
+at the same time|al mismo tiempo/a la vez|ao mesmo tempo|allo stesso tempo/contemporaneamente/nello stesso momento
+recently|hace poco/recientemente/últimamente|recentemente/há pouco tempo/ultimamente|di recente/recentemente/ultimamente
+every day|todos los días/cada día|todos os dias/todo dia|ogni giorno/tutti i giorni
+time (it takes time)|el tiempo|o tempo|il tempo
+time (three times)|la vez|a vez|la volta
+moment|el momento|o momento|il momento/l'attimo
+second (time)|el segundo|o segundo|il secondo
+minute|el minuto|o minuto|il minuto
+hour|la hora|a hora|l'ora
+half an hour|media hora|meia hora|mezz'ora/mezzora
+day|el día|o dia|il giorno
+week|la semana|a semana|la settimana
+weekend|el fin de semana|o fim de semana/final de semana|il fine settimana/il weekend
+month|el mes|o mês|il mese
+year|el año|o ano|l'anno
+century|el siglo|o século|il secolo
+morning|la mañana|a manhã|la mattina/il mattino
+noon|el mediodía|o meio-dia|il mezzogiorno
+afternoon|la tarde|a tarde|il pomeriggio
+evening|la tarde/la noche|a noite|la sera
+night|la noche|a noite|la notte
+midnight|la medianoche|a meia-noite|la mezzanotte
+Monday|el lunes|a segunda-feira/a segunda|il lunedì
+Tuesday|el martes|a terça-feira/a terça|il martedì
+Wednesday|el miércoles|a quarta-feira/a quarta|il mercoledì
+Thursday|el jueves|a quinta-feira/a quinta|il giovedì
+Friday|el viernes|a sexta-feira/a sexta|il venerdì
+Saturday|el sábado|o sábado|il sabato
+Sunday|el domingo|o domingo|la domenica
+January|enero|janeiro|gennaio
+February|febrero|fevereiro|febbraio
+March|marzo|março|marzo
+April|abril|abril|aprile
+May|mayo|maio|maggio
+June|junio|junho|giugno
+July|julio|julho|luglio
+August|agosto|agosto|agosto
+September|septiembre/setiembre|setembro|settembre
+October|octubre|outubro|ottobre
+November|noviembre|novembro|novembre
+December|diciembre|dezembro|dicembre
+spring (season)|la primavera|a primavera|la primavera
+summer|el verano|o verão|l'estate
+autumn|el otoño|o outono|l'autunno
+winter|el invierno|o inverno|l'inverno
+season (of the year)|la estación|a estação|la stagione
+date (calendar)|la fecha|a data|la data
+calendar|el calendario|o calendário|il calendario
+public holiday|el festivo/el día festivo/la fiesta|o feriado|il giorno festivo/la festa/la festività
+past|el pasado|o passado|il passato
+future|el futuro|o futuro|il futuro
+present (now)|el presente|o presente|il presente
+daily|diario/diaria/diariamente/a diario|diário/diária/diariamente|quotidiano/quotidiana/giornaliero/quotidianamente
+# Numbers
+zero|cero|zero|zero
+one (number)|uno/una/un|um/uma|uno/una/un
+two|dos|dois/duas|due
+three|tres|três|tre
+four|cuatro|quatro|quattro
+five|cinco|cinco|cinque
+six|seis|seis/meia|sei
+seven|siete|sete|sette
+eight|ocho|oito|otto
+nine|nueve|nove|nove
+ten|diez|dez|dieci
+eleven|once|onze|undici
+twelve|doce|doze|dodici
+thirteen|trece|treze|tredici
+fourteen|catorce|quatorze/catorze|quattordici
+fifteen|quince|quinze|quindici
+sixteen|dieciséis|dezesseis|sedici
+seventeen|diecisiete|dezessete|diciassette
+eighteen|dieciocho|dezoito|diciotto
+nineteen|diecinueve|dezenove|diciannove
+twenty|veinte|vinte|venti
+thirty|treinta|trinta|trenta
+forty|cuarenta|quarenta|quaranta
+fifty|cincuenta|cinquenta|cinquanta
+sixty|sesenta|sessenta|sessanta
+seventy|setenta|setenta|settanta
+eighty|ochenta|oitenta|ottanta
+ninety|noventa|noventa|novanta
+hundred|cien/ciento|cem/cento|cento
+five hundred|quinientos/quinientas|quinhentos/quinhentas|cinquecento
+thousand|mil|mil|mille
+million|un millón/millón|um milhão/milhão|un milione/milione
+first (1st)|primero/primera/primer|primeiro/primeira|primo/prima
+second (2nd)|segundo/segunda|segundo/segunda|secondo/seconda
+third (3rd)|tercero/tercera/tercer|terceiro/terceira|terzo/terza
+last (the last one)|último/última|último/última|ultimo/ultima
+next|próximo/próxima/siguiente|próximo/próxima/seguinte|prossimo/prossima/successivo/seguente
+half (half a kilo)|medio/media|meio/meia|mezzo/mezza
+half (the noun)|la mitad|a metade|la metà
+quarter (1/4)|un cuarto/la cuarta parte|um quarto/a quarta parte|un quarto
+double|doble/el doble|dobro/duplo/o dobro|doppio/il doppio
+pair|el par/la pareja|o par|il paio/la coppia
+number|el número|o número|il numero
+percent|por ciento/el porcentaje|por cento|per cento/percento
+once|una vez|uma vez|una volta
+twice|dos veces|duas vezes|due volte

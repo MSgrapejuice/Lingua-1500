@@ -1,0 +1,332 @@
+# Home
+house|la casa|a casa|la casa
+flat, apartment|el piso/el apartamento|o apartamento|l'appartamento
+room|la habitación/el cuarto|o quarto/o cômodo|la stanza/la camera
+bedroom|el dormitorio/la habitación|o quarto|la camera da letto/la camera
+living room|el salón/la sala de estar|a sala/a sala de estar|il soggiorno/il salotto
+dining room|el comedor|a sala de jantar|la sala da pranzo
+kitchen|la cocina|a cozinha|la cucina
+bathroom|el baño/el cuarto de baño|o banheiro|il bagno
+toilet|el baño/el váter/el inodoro/el aseo|o banheiro/o vaso sanitário/a privada|il bagno/il gabinetto/la toilette
+corridor, hallway|el pasillo|o corredor|il corridoio
+roof|el tejado/el techo|o telhado/o teto|il tetto
+ceiling|el techo|o teto|il soffitto
+floor (what you walk on)|el suelo|o chão/o piso|il pavimento
+floor (storey)|la planta/el piso|o andar|il piano
+balcony|el balcón|a varanda/a sacada|il balcone
+garden|el jardín|o jardim|il giardino
+garage|el garaje|a garagem|il garage/il box
+door|la puerta|a porta|la porta
+window|la ventana|a janela|la finestra
+wall|la pared/el muro|a parede/o muro|il muro/la parete
+stairs|la escalera/las escaleras|a escada/as escadas|le scale/la scala
+lift, elevator|el ascensor|o elevador|l'ascensore
+key|la llave|a chave|la chiave
+lock|la cerradura|a fechadura|la serratura
+furniture|los muebles/el mueble|os móveis/a mobília|i mobili/il mobile
+table|la mesa|a mesa|il tavolo/la tavola
+chair|la silla|a cadeira|la sedia
+sofa|el sofá|o sofá|il divano
+bed|la cama|a cama|il letto
+wardrobe|el armario|o guarda-roupa/o armário|l'armadio/il guardaroba
+shelf|la estantería/el estante/la balda|a prateleira/a estante|lo scaffale/la mensola/il ripiano
+drawer|el cajón|a gaveta|il cassetto
+mirror|el espejo|o espelho|lo specchio
+lamp|la lámpara|a lâmpada/o abajur/a luminária|la lampada
+light|la luz|a luz|la luce
+curtain|la cortina|a cortina|la tenda
+pillow|la almohada|o travesseiro/a almofada|il cuscino
+blanket|la manta|o cobertor/a manta|la coperta
+sheet (bed)|la sábana|o lençol|il lenzuolo
+picture|el cuadro/la imagen|o quadro/a imagem|il quadro/l'immagine
+clock, watch|el reloj|o relógio|l'orologio
+fridge|la nevera/el frigorífico|a geladeira|il frigorifero/il frigo
+oven|el horno|o forno|il forno
+microwave|el microondas|o micro-ondas|il microonde/il forno a microonde
+frying pan|la sartén|a frigideira|la padella
+dishwasher|el lavavajillas|a lava-louças/a máquina de lavar louça|la lavastoviglie
+washing machine|la lavadora|a máquina de lavar/a lavadora|la lavatrice
+heating|la calefacción|o aquecimento/o aquecedor|il riscaldamento
+air conditioning|el aire acondicionado|o ar-condicionado|l'aria condizionata
+electricity|la electricidad/la luz|a eletricidade/a luz|l'elettricità/la corrente/la luce
+rent|el alquiler|o aluguel|l'affitto
+wood|la madera|a madeira|il legno
+plastic|el plástico|o plástico|la plastica
+glass (material)|el vidrio/el cristal|o vidro|il vetro
+paper|el papel|o papel|la carta
+rubbish, trash|la basura|o lixo|la spazzatura/i rifiuti/l'immondizia
+bin, trash can|el cubo de basura/la papelera/el cubo de la basura|a lixeira/a lata de lixo/o lixo|il cestino/il bidone/la pattumiera
+towel|la toalla|a toalha|l'asciugamano
+soap|el jabón|o sabonete/o sabão|il sapone
+shampoo|el champú|o xampu/o shampoo|lo shampoo
+toothbrush|el cepillo de dientes|a escova de dentes|lo spazzolino/lo spazzolino da denti
+toothpaste|la pasta de dientes/el dentífrico/la pasta dental|a pasta de dente/o creme dental/a pasta de dentes|il dentifricio
+toilet paper|el papel higiénico|o papel higiênico|la carta igienica
+shower|la ducha|o chuveiro/a ducha/o banho|la doccia
+bath, bathtub|la bañera|a banheira|la vasca/la vasca da bagno
+tap|el grifo|a torneira|il rubinetto
+box|la caja|a caixa|la scatola/la cassa
+scissors|las tijeras|a tesoura|le forbici
+umbrella|el paraguas|o guarda-chuva|l'ombrello
+alarm clock|el despertador|o despertador|la sveglia
+rug, carpet|la alfombra|o tapete/o carpete|il tappeto/la moquette
+bowl|el cuenco/el tazón/el bol|a tigela|la ciotola/la scodella
+candle|la vela|a vela|la candela
+tool|la herramienta|a ferramenta|l'attrezzo/lo strumento
+# City
+city|la ciudad|a cidade|la città
+village|el pueblo/la aldea|a aldeia/o povoado/a vila|il paese/il villaggio/il paesino
+country (nation)|el país|o país|il paese/la nazione
+countryside|el campo|o campo/o interior|la campagna
+street|la calle|a rua|la strada/la via
+road|la carretera/el camino|a estrada/a rodovia|la strada
+path, way|el camino|o caminho|il sentiero/la strada/il cammino/la via
+corner|la esquina/el rincón|a esquina/o canto|l'angolo
+traffic light|el semáforo|o semáforo/o sinal/o farol|il semaforo
+bridge|el puente|a ponte|il ponte
+square (in a town)|la plaza|a praça|la piazza
+park|el parque|o parque|il parco
+centre|el centro|o centro|il centro
+neighbourhood|el barrio|o bairro|il quartiere
+building|el edificio|o prédio/o edifício|l'edificio/il palazzo
+church|la iglesia|a igreja|la chiesa
+castle|el castillo|o castelo|il castello
+museum|el museo|o museu|il museo
+cinema|el cine|o cinema|il cinema
+theatre|el teatro|o teatro|il teatro
+library|la biblioteca|a biblioteca|la biblioteca
+hospital|el hospital|o hospital|l'ospedale
+post office|correos/la oficina de correos|o correio/os correios/a agência dos correios|la posta/l'ufficio postale/le poste
+police|la policía|a polícia|la polizia
+hotel|el hotel|o hotel|l'albergo/l'hotel
+place|el lugar/el sitio|o lugar/o local|il posto/il luogo
+world|el mundo|o mundo|il mondo
+abroad|el extranjero/en el extranjero/al extranjero|o exterior/no exterior/para o exterior|l'estero/all'estero
+address|la dirección|o endereço|l'indirizzo
+Spain|España|a Espanha|la Spagna
+Portugal|Portugal|Portugal|il Portogallo
+Italy|Italia|a Itália|l'Italia
+Brazil|Brasil|o Brasil|il Brasile
+Germany|Alemania|a Alemanha|la Germania
+France|Francia|a França|la Francia
+England|Inglaterra|a Inglaterra|l'Inghilterra
+United States|Estados Unidos/los Estados Unidos|os Estados Unidos|gli Stati Uniti
+Europe|Europa|a Europa|l'Europa
+direction|la dirección/el sentido|a direção|la direzione
+distance|la distancia|a distância|la distanza
+kilo|el kilo|o quilo|il chilo
+map|el mapa/el plano|o mapa|la mappa/la cartina/la carta
+kilometre|el kilómetro|o quilômetro|il chilometro
+area, zone|la zona/el área|a área/a região/a zona|la zona/l'area
+farm|la granja|a fazenda|la fattoria
+# Travel
+airport|el aeropuerto|o aeroporto|l'aeroporto
+station|la estación|a estação|la stazione
+stop (bus stop)|la parada|a parada/o ponto/o ponto de ônibus|la fermata
+train|el tren|o trem|il treno
+underground, subway|el metro|o metrô|la metropolitana/la metro
+bus|el autobús/el bus|o ônibus|l'autobus/il pullman
+car|el coche|o carro|la macchina/l'auto/l'automobile
+taxi|el taxi|o táxi|il taxi
+bicycle|la bicicleta/la bici|a bicicleta/a bike|la bicicletta/la bici
+motorbike|la moto/la motocicleta|a moto/a motocicleta|la moto/la motocicletta
+truck, lorry|el camión|o caminhão|il camion
+plane|el avión|o avião|l'aereo/l'aeroplano
+ship|el barco/el buque|o navio/o barco|la nave
+boat|el barco/la barca|o barco|la barca
+flight|el vuelo|o voo|il volo
+trip, journey|el viaje|a viagem|il viaggio
+holiday, vacation|las vacaciones|as férias|le vacanze/la vacanza/le ferie
+tourist|el turista/la turista|o turista/a turista|il turista/la turista
+suitcase|la maleta|a mala|la valigia
+passport|el pasaporte|o passaporte|il passaporto
+ticket (travel)|el billete|a passagem/o bilhete|il biglietto
+ticket (for a show)|la entrada|o ingresso|il biglietto
+delay|el retraso|o atraso|il ritardo
+platform (train)|el andén/la vía|a plataforma|il binario/la banchina
+exit|la salida|a saída|l'uscita
+entrance|la entrada|a entrada|l'entrata/l'ingresso
+parking, car park|el aparcamiento/el parking|o estacionamento|il parcheggio
+petrol, gas|la gasolina|a gasolina|la benzina
+petrol station|la gasolinera|o posto de gasolina/o posto|il distributore/il benzinaio/la stazione di servizio
+wheel|la rueda|a roda|la ruota
+driving licence|el carné de conducir/el permiso de conducir/el carnet de conducir|a carteira de motorista/a habilitação/a carteira|la patente/la patente di guida
+traffic jam|el atasco|o engarrafamento/o congestionamento|l'ingorgo/la coda/il traffico
+traffic|el tráfico|o trânsito/o tráfego|il traffico
+accident|el accidente|o acidente|l'incidente
+border|la frontera|a fronteira|la frontiera/il confine
+seat|el asiento|o assento/o lugar|il posto/il sedile
+reservation|la reserva|a reserva|la prenotazione
+luggage|el equipaje|a bagagem|il bagaglio/i bagagli
+timetable, schedule|el horario|o horário/a programação|l'orario
+# Money and shopping
+money|el dinero|o dinheiro|i soldi/il denaro
+price|el precio|o preço|il prezzo
+offer|la oferta|a oferta|l'offerta
+discount|el descuento/la rebaja|o desconto|lo sconto
+checkout, till|la caja|o caixa|la cassa
+bank|el banco|o banco|la banca
+account (bank)|la cuenta|a conta|il conto
+card|la tarjeta|o cartão|la carta/la tessera
+credit card|la tarjeta de crédito|o cartão de crédito|la carta di credito
+cash|el efectivo/el dinero en efectivo/en efectivo|o dinheiro/o dinheiro vivo/em dinheiro/em espécie|i contanti/in contanti
+change (coins back)|el cambio|o troco|il resto
+coin|la moneda|a moeda|la moneta
+tax|el impuesto|o imposto|la tassa/l'imposta
+insurance|el seguro|o seguro|l'assicurazione
+debt|la deuda|a dívida|il debito
+shop|la tienda|a loja|il negozio
+shopping (to go shopping)|las compras/la compra|as compras|la spesa/lo shopping/gli acquisti
+market|el mercado|a feira/o mercado|il mercato
+supermarket|el supermercado|o supermercado|il supermercato
+bakery|la panadería|a padaria|il panificio/la panetteria/il forno
+pharmacy|la farmacia|a farmácia|la farmacia
+order (purchase)|el pedido|o pedido/a encomenda|l'ordine/l'ordinazione
+receipt|el recibo/el tique/el ticket|o recibo/a nota fiscal/a nota|lo scontrino/la ricevuta
+parcel, package|el paquete|o pacote/a encomenda|il pacco/il pacchetto
+queue, line|la cola/la fila|a fila|la fila/la coda
+# Work
+work|el trabajo|o trabalho|il lavoro
+job|el trabajo/el empleo|o emprego/o trabalho|il lavoro/l'impiego
+profession|la profesión|a profissão|la professione/il mestiere
+company|la empresa/la compañía|a empresa/a companhia|l'azienda/la ditta/l'impresa/la società
+office|la oficina|o escritório|l'ufficio
+meeting|la reunión|a reunião|la riunione
+appointment|la cita|o compromisso/a consulta/a hora marcada|l'appuntamento
+task|la tarea|a tarefa|il compito
+project|el proyecto|o projeto|il progetto
+result|el resultado|o resultado|il risultato
+plan|el plan|o plano|il piano
+idea|la idea|a ideia|l'idea
+problem|el problema|o problema|il problema
+solution|la solución|a solução|la soluzione
+question|la pregunta|a pergunta|la domanda
+answer|la respuesta|a resposta|la risposta
+mistake|el error/la equivocación/el fallo|o erro/o engano|l'errore/lo sbaglio
+example|el ejemplo|o exemplo|l'esempio
+reason|la razón/el motivo|a razão/o motivo|la ragione/il motivo
+goal, aim|el objetivo/la meta|o objetivo/a meta|l'obiettivo/lo scopo/la meta
+success|el éxito|o sucesso|il successo
+beginning|el principio/el comienzo/el inicio|o começo/o início/o princípio|l'inizio/il principio
+end|el final/el fin|o fim/o final|la fine
+part|la parte|a parte|la parte
+help|la ayuda|a ajuda|l'aiuto
+CV, résumé|el currículum/el currículo|o currículo|il curriculum
+contract|el contrato|o contrato|il contratto
+salary|el sueldo/el salario|o salário|lo stipendio/il salario
+break, pause|el descanso/la pausa|o intervalo/a pausa|la pausa
+quality|la calidad|a qualidade|la qualità
+amount, quantity|la cantidad|a quantidade|la quantità
+business|el negocio/los negocios|o negócio/os negócios|gli affari/l'affare
+employee|el empleado/la empleada|o funcionário/a funcionária/o empregado|l'impiegato/l'impiegata/il dipendente
+interview|la entrevista|a entrevista|il colloquio/l'intervista
+# Body
+body|el cuerpo|o corpo|il corpo
+head|la cabeza|a cabeça|la testa/il capo
+face|la cara/el rostro|o rosto/a cara|la faccia/il viso/il volto
+eye|el ojo|o olho|l'occhio
+ear|la oreja/el oído|a orelha/o ouvido|l'orecchio
+nose|la nariz|o nariz|il naso
+mouth|la boca|a boca|la bocca
+tooth|el diente/la muela|o dente|il dente
+tongue|la lengua|a língua|la lingua
+lip|el labio|o lábio|il labbro
+hair|el pelo/el cabello|o cabelo|i capelli/il capello
+neck|el cuello|o pescoço|il collo
+throat|la garganta|a garganta|la gola
+shoulder|el hombro|o ombro|la spalla
+arm|el brazo|o braço|il braccio
+hand|la mano|a mão|la mano
+finger|el dedo|o dedo|il dito
+back (body)|la espalda|as costas|la schiena
+chest|el pecho|o peito|il petto
+belly|la barriga/la tripa/el vientre|a barriga|la pancia
+stomach|el estómago|o estômago|lo stomaco
+leg|la pierna|a perna|la gamba
+knee|la rodilla|o joelho|il ginocchio
+foot|el pie|o pé|il piede
+skin|la piel|a pele|la pelle
+heart|el corazón|o coração|il cuore
+blood|la sangre|o sangue|il sangue
+bone|el hueso|o osso|l'osso
+brain|el cerebro|o cérebro|il cervello
+voice|la voz|a voz|la voce
+# Health
+health|la salud|a saúde|la salute
+illness|la enfermedad|a doença|la malattia
+pain|el dolor|a dor|il dolore
+headache|el dolor de cabeza|a dor de cabeça|il mal di testa
+fever|la fiebre|a febre|la febbre
+cold (illness)|el resfriado/el constipado/el catarro|o resfriado|il raffreddore
+cough|la tos|a tosse|la tosse
+flu|la gripe|a gripe|l'influenza
+medicine (that you take)|la medicina/el medicamento|o remédio/o medicamento|la medicina/il farmaco/il medicinale
+pill|la pastilla/la píldora|o comprimido/a pílula|la pillola/la pastiglia/la compressa
+prescription|la receta/la receta médica|a receita/a receita médica|la ricetta/la ricetta medica
+emergency|la emergencia/la urgencia|a emergência/a urgência|l'emergenza
+ambulance|la ambulancia|a ambulância|l'ambulanza
+injury, wound|la herida/la lesión|o ferimento/a ferida/a lesão|la ferita/la lesione
+sleep (noun)|el sueño|o sono|il sonno
+dream|el sueño|o sonho|il sogno
+strength|la fuerza|a força|la forza
+gym|el gimnasio|a academia|la palestra
+weight|el peso|o peso|il peso
+dentist|el dentista/la dentista|o dentista/a dentista|il dentista/la dentista
+diet|la dieta|a dieta|la dieta
+# Clothes
+clothes|la ropa|a roupa/as roupas|i vestiti/l'abbigliamento/gli abiti
+shirt|la camisa|a camisa|la camicia
+T-shirt|la camiseta|a camiseta|la maglietta/la t-shirt
+trousers, pants|los pantalones/el pantalón|a calça/as calças|i pantaloni
+jeans|los vaqueros/los tejanos/los jeans|o jeans/a calça jeans|i jeans
+skirt|la falda|a saia|la gonna
+dress|el vestido|o vestido|il vestito/l'abito
+suit|el traje|o terno|il completo/il vestito/l'abito
+jacket|la chaqueta|a jaqueta/o casaco|la giacca
+coat|el abrigo|o casaco/o sobretudo|il cappotto
+jumper, sweater|el jersey/el suéter|o suéter/a blusa/a blusa de lã|il maglione
+shoes|los zapatos|os sapatos|le scarpe
+trainers, sneakers|las zapatillas/las deportivas/las zapatillas de deporte|o tênis/os tênis|le scarpe da ginnastica
+boots|las botas|as botas|gli stivali
+socks|los calcetines|as meias|i calzini/le calze
+hat|el sombrero|o chapéu|il cappello
+cap|la gorra|o boné|il berretto/il cappellino
+gloves|los guantes|as luvas|i guanti
+scarf|la bufanda/el pañuelo|o cachecol/o lenço|la sciarpa
+bag|la bolsa/el bolso|a bolsa/a sacola|la borsa/il sacchetto
+pocket|el bolsillo|o bolso|la tasca
+backpack|la mochila|a mochila|lo zaino
+wallet|la cartera/el monedero|a carteira|il portafoglio
+glasses|las gafas|os óculos|gli occhiali
+sunglasses|las gafas de sol|os óculos de sol/os óculos escuros|gli occhiali da sole
+ring|el anillo|o anel|l'anello
+size (clothes)|la talla|o tamanho|la taglia
+underwear|la ropa interior|a roupa íntima/a roupa de baixo|la biancheria intima/la biancheria/l'intimo
+swimsuit|el bañador/el traje de baño|o maiô/a roupa de banho/a sunga|il costume da bagno/il costume
+belt|el cinturón|o cinto|la cintura
+# School and language
+school|la escuela/el colegio|a escola|la scuola
+university|la universidad|a universidade/a faculdade|l'università
+class, lesson|la clase|a aula|la lezione/la classe
+course|el curso|o curso|il corso
+exam|el examen|a prova/o exame|l'esame
+mark, grade|la nota|a nota|il voto
+homework|los deberes/la tarea|a lição de casa/o dever de casa/a tarefa|i compiti/i compiti per casa
+book|el libro|o livro|il libro
+notebook|el cuaderno/la libreta|o caderno|il quaderno
+pen|el bolígrafo/el boli|a caneta|la penna
+pencil|el lápiz|o lápis|la matita
+page|la página|a página|la pagina
+text|el texto|o texto|il testo
+word|la palabra|a palavra|la parola
+sentence|la frase/la oración|a frase|la frase
+letter (of the alphabet)|la letra|a letra|la lettera
+letter (post)|la carta|a carta|la lettera
+language|el idioma/la lengua|a língua/o idioma|la lingua
+grammar|la gramática|a gramática|la grammatica
+dictionary|el diccionario|o dicionário|il dizionario
+topic|el tema|o assunto/o tema|l'argomento/il tema
+story|la historia/el cuento|a história/o conto|la storia/il racconto
+history|la historia|a história|la storia
+science|la ciencia|a ciência|la scienza
+translation|la traducción|a tradução|la traduzione
