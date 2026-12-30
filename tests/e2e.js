@@ -3,9 +3,10 @@ const {chromium}=require(process.env.PW||'playwright');const fs=require('fs'),pa
 const APP=path.join(__dirname,'../docs'),SHOT=process.env.SHOTS||'/tmp/shots';fs.mkdirSync(SHOT,{recursive:true});
 const T={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webmanifest':'application/manifest+json','.woff2':'font/woff2','.png':'image/png'};
 const BASE=`http://localhost:${+process.env.PORT||8099}/lingua/`;
+const DOCS=process.env.DOCS||'http://127.0.0.1:8085/v1/projects/demo-l/databases/(default)/documents'; // set DOCS to test against the real storage
 const run=s=>!process.env.ONLY||process.env.ONLY.includes(s),PORT=+process.env.PORT||8099; // ONLY=AC runs parts A and C
 const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]).replace(/^\/lingua\//,'')||'index.html';const f=path.join(APP,p);
- if(!fs.existsSync(f)){r.writeHead(404);return r.end()}let b=fs.readFileSync(f);if(p==='config.js')b='window.SYNC_PROJECT="";window.SYNC_BASE="http://127.0.0.1:8085/v1/projects/demo-l/databases/(default)/documents";';
+ if(!fs.existsSync(f)){r.writeHead(404);return r.end()}let b=fs.readFileSync(f);if(p==='config.js')b='window.SYNC_PROJECT="";window.SYNC_BASE="'+DOCS+'";';
  r.writeHead(200,{'content-type':T[path.extname(f)]||'text/plain'});r.end(b)});
 let pass=0,fail=0;const ok=(c,m)=>{c?pass++:fail++;console.log((c?'ok   ':'FAIL ')+m)};
 const day=n=>new Date(2027,0,4+n,10,0,0);
@@ -16,7 +17,7 @@ async function round(p,fn){let n=0;while(await p.$('.q')){const w=await cur(p);f
 const right=(w,l)=>w[l][0];
 async function first(p,kinds,pace){await p.click('#go');for(const l of ['es','pt','it']){if(!kinds[l])await p.uncheck(`input[data-l=${l}]`);else if(kinds[l]==='r')await p.click(`button[data-l=${l}][data-k=r]`)}await p.click('#nx');if(pace)await p.click(`button[data-p="${pace}"]`);await p.click('#ok')}
 (async()=>{await new Promise(r=>srv.listen(PORT,r));
-const b=await chromium.launch();const phone={viewport:{width:390,height:844},deviceScaleFactor:2,hasTouch:true,isMobile:true,userAgent:'Mozilla/5.0 (iPhone; CPU iPhone OS 19_0 like Mac OS X) AppleWebKit/605.1.15 Version/19.0 Mobile Safari/604.1'};
+const b=await chromium.launch(process.env.PROXY?{proxy:{server:process.env.PROXY,bypass:'localhost,127.0.0.1'}}:{});const phone={viewport:{width:390,height:844},deviceScaleFactor:2,hasTouch:true,isMobile:true,userAgent:'Mozilla/5.0 (iPhone; CPU iPhone OS 19_0 like Mac OS X) AppleWebKit/605.1.15 Version/19.0 Mobile Safari/604.1'};
 const errs=[];const mk=async(o,d)=>{const c=await b.newContext(o),p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));await p.clock.setFixedTime(day(d||0));await p.goto(BASE);return[c,p]};
 const shot=(p,n)=>p.screenshot({path:SHOT+'/'+n+'.png'});
 const wide=async(p,n)=>ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'no sideways scroll: '+n);
@@ -90,7 +91,7 @@ if(run("C")){ // C: sync between two devices, against the real Firestore emulato
  await p1.click('#set');await p1.click('#rd summary');await p1.fill('#rtx',JSON.stringify({app:'lingua1500',state:a}));await p1.click('#rst');await p1.click('#ryes');await p1.waitForFunction(()=>document.getElementById('sync')&&document.getElementById('sync').textContent==='Synced');await p2.reload();await p2.waitForFunction(()=>document.getElementById('sync').textContent==='Synced');
  ok(Object.keys((await st(p2)).c).length===15,'a restored backup reaches the other device');
  // what the storage sees, and the rules
- const U='http://127.0.0.1:8085/v1/projects/demo-l/databases/(default)/documents/progress';
+ const U=DOCS+'/progress';
  const id=await p1.evaluate(async c=>{const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('lingua1500-id:'+c.replace(/-/g,'')));return[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')},code);
  const doc=await(await fetch(U+'/'+id)).json();ok(!doc.fields.d.stringValue.includes('w0001'),'stored progress is unreadable without the code');
  ok((await fetch(U)).status===403,'rules: nobody can list');ok((await fetch(U+'/'+id,{method:'DELETE'})).status===403,'rules: nobody can delete');
